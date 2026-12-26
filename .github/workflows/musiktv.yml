@@ -33,9 +33,8 @@ jobs:
 
       - name: MusikTV EPG & Senderliste generieren
         id: musiktv
-        working-directory: .
         run: |
-          python MusikTV/musiktv.py
+          python musiktv.py
 
       - name: Änderungen in Git committen und pushen
         if: success()
