@@ -1,0 +1,998 @@
+{
+  "generated": "2026-12-26T19:58:05.156347+01:00",
+  "genre": "music",
+  "channels": {
+    "de": {
+      "6aaa1f33083227098739435d": {
+        "id": "635177ecff6cd5445d7f9b0b-6aaa1f33083227098739435d",
+        "gridKey": "6aaa1f33083227098739435d",
+        "name": "VEEPS Concert Pass",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/6fba9fc8-1826-423c-9924-655ebbfd3066/VEEPS_Concert_Pass_1920x1080_ColorWHT_REDRDX.png"
+      },
+      "688d3b2ba6fe30698ab42009": {
+        "id": "635177ecff6cd5445d7f9b0b-688d3b2ba6fe30698ab42009",
+        "gridKey": "688d3b2ba6fe30698ab42009",
+        "name": "XITE R&B Classic Jams",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/76d66318-c24b-4af3-b65d-ed3a68115d54/xiterbclassicjams_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68965c76e4a79cd0c3f845da": {
+        "id": "635177ecff6cd5445d7f9b0b-68965c76e4a79cd0c3f845da",
+        "gridKey": "68965c76e4a79cd0c3f845da",
+        "name": "XITE Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/84d3d645-d075-4f03-84e4-9d62b388102a/xitehits_logo_WHITE_-_Arlette_FiranRDX2.png"
+      },
+      "62ee74af52f7d73061eec491": {
+        "id": "635177ecff6cd5445d7f9b0b-62ee74af52f7d73061eec491",
+        "gridKey": "62ee74af52f7d73061eec491",
+        "name": "Euro Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/97cac846-984e-4fdc-881a-6d4201d3849f/Euro_hits.png"
+      },
+      "61aa9f50784a2161d3caf7fb": {
+        "id": "635177ecff6cd5445d7f9b0b-61aa9f50784a2161d3caf7fb",
+        "gridKey": "61aa9f50784a2161d3caf7fb",
+        "name": "Remember the ‘80s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b0655223-8876-4ca6-be40-7886947328d8/remember_the_80s.png"
+      },
+      "62d7f68fb19cbf65dc7bef7c": {
+        "id": "635177ecff6cd5445d7f9b0b-62d7f68fb19cbf65dc7bef7c",
+        "gridKey": "62d7f68fb19cbf65dc7bef7c",
+        "name": "Qello Concerts",
+        "logo": "https://provider-static.plex.tv/2/epg/channels/logos/gracenote/26655d04221a66d105b317c0bba65113.png"
+      },
+      "60b0f65c0c8ffb002c821a75": {
+        "id": "635177ecff6cd5445d7f9b0b-60b0f65c0c8ffb002c821a75",
+        "gridKey": "60b0f65c0c8ffb002c821a75",
+        "name": "Qwest TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9625dc39-aca4-4f28-91ca-e2b61c6c726a/Channel_Hero_Logo_-_1500x1000.png"
+      },
+      "62f15810a3ffe928ef806c75": {
+        "id": "635177ecff6cd5445d7f9b0b-62f15810a3ffe928ef806c75",
+        "gridKey": "62f15810a3ffe928ef806c75",
+        "name": "Flashback 70s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/32c9c7ca-8544-4434-92c5-9a5dd9577746/flashback_70srdx.png"
+      },
+      "62f13eeded056a1db9ef3d54": {
+        "id": "635177ecff6cd5445d7f9b0b-62f13eeded056a1db9ef3d54",
+        "gridKey": "62f13eeded056a1db9ef3d54",
+        "name": "Nothin' But 90s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d5318898-f807-4c7f-b2b4-c4173aaae1ea/Nothin_But_90s.png"
+      },
+      "62efbb8652f7d73061eec498": {
+        "id": "635177ecff6cd5445d7f9b0b-62efbb8652f7d73061eec498",
+        "gridKey": "62efbb8652f7d73061eec498",
+        "name": "Alternative",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/bf09a995-48fe-45f6-abb3-56b442494c12/Rock_alternatives_Rdx.png"
+      },
+      "62ee7ae2271f393d2d9f709e": {
+        "id": "635177ecff6cd5445d7f9b0b-62ee7ae2271f393d2d9f709e",
+        "gridKey": "62ee7ae2271f393d2d9f709e",
+        "name": "Hip-Hop/R&B",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/2693c8ce-05be-463b-894e-62e3a1f3b834/hip_hop_r_n_b_rdx.png"
+      },
+      "61aa97d4113e1e5137fd5325": {
+        "id": "635177ecff6cd5445d7f9b0b-61aa97d4113e1e5137fd5325",
+        "gridKey": "61aa97d4113e1e5137fd5325",
+        "name": "Greatest Holiday Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9dcf883f-642f-4a03-bc1b-4dfeb845b99e/13895_SM_Plex_Logos_GreatestHolidayHits_1500x1000_Dark-Background.png"
+      },
+      "62ee72cc271f393d2d9f7098": {
+        "id": "635177ecff6cd5445d7f9b0b-62ee72cc271f393d2d9f7098",
+        "gridKey": "62ee72cc271f393d2d9f7098",
+        "name": "Y2K",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ca8ce15a-6f58-4602-9d8c-d66bb894d7a2/Y2K.png"
+      },
+      "62efba6588a16bb7d6b6fb58": {
+        "id": "635177ecff6cd5445d7f9b0b-62efba6588a16bb7d6b6fb58",
+        "gridKey": "62efba6588a16bb7d6b6fb58",
+        "name": "Éxitos del Momento",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/db81c10a-93cb-4966-ae48-5e3f0f741110/Exitos_Del_momento.png"
+      },
+      "63226c03e67cf9cd9011fcdf": {
+        "id": "635177ecff6cd5445d7f9b0b-63226c03e67cf9cd9011fcdf",
+        "gridKey": "63226c03e67cf9cd9011fcdf",
+        "name": "TRACE Latina",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png"
+      },
+      "62ee6eae271f393d2d9f7096": {
+        "id": "635177ecff6cd5445d7f9b0b-62ee6eae271f393d2d9f7096",
+        "gridKey": "62ee6eae271f393d2d9f7096",
+        "name": "Today's K-Pop",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9508b18a-0b6a-4281-888a-bde4bbfe10cd/Todays_K_Pop.png"
+      },
+      "6322658be67cf9cd9011fcda": {
+        "id": "635177ecff6cd5445d7f9b0b-6322658be67cf9cd9011fcda",
+        "gridKey": "6322658be67cf9cd9011fcda",
+        "name": "TRACE Urban",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png"
+      },
+      "6329474265c8569187176338": {
+        "id": "635177ecff6cd5445d7f9b0b-6329474265c8569187176338",
+        "gridKey": "6329474265c8569187176338",
+        "name": "TRACE Brazuca",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/db23a2fc-104e-4ef8-8356-6a4d87ed1a46/trace_brazuca_dark_-_Nathan_BECKER__1_.png"
+      },
+      "62d7f6904d0067dd4d60d0de": {
+        "id": "635177ecff6cd5445d7f9b0b-62d7f6904d0067dd4d60d0de",
+        "gridKey": "62d7f6904d0067dd4d60d0de",
+        "name": "Stingray Karaoke",
+        "logo": "https://provider-static.plex.tv/9/epg/channels/logos/gracenote/9d4554d270d89a20e7cfbcbc6dd87c25.png"
+      },
+      "66be8cd4871131188099527e": {
+        "id": "635177ecff6cd5445d7f9b0b-66be8cd4871131188099527e",
+        "gridKey": "66be8cd4871131188099527e",
+        "name": "TRACE UK",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/23feecc3-94f6-49b7-98e6-1828f42695ea/1500X1000_PNG_w_transparent_background__Logo_suitable_for_dark_backgrounds__-_Pierre_Gournay.png"
+      },
+      "61aa9e73784a2161d3caf7f9": {
+        "id": "635177ecff6cd5445d7f9b0b-61aa9e73784a2161d3caf7f9",
+        "gridKey": "61aa9e73784a2161d3caf7f9",
+        "name": "Stingray Hot Country",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/21cb88d9-8ca5-4a3c-b8dc-ca5b42ed351d/13212_SM_Plex_Logos_Hot-Country_1500x1000_V01-white_-_Olivia_bronfman.png"
+      },
+      "62fbf197c67d52bddf74cc87": {
+        "id": "635177ecff6cd5445d7f9b0b-62fbf197c67d52bddf74cc87",
+        "gridKey": "62fbf197c67d52bddf74cc87",
+        "name": "Movie Music by Stingray",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a28301e1-00c2-4783-9a44-1e822be96cb9/11810_MMS_Plex-TV_Channel-Logo_1500x1000_V01-Color-Rev.png"
+      },
+      "61aaa0cc784a2161d3caf7ff": {
+        "id": "635177ecff6cd5445d7f9b0b-61aaa0cc784a2161d3caf7ff",
+        "gridKey": "61aaa0cc784a2161d3caf7ff",
+        "name": "Classic Rock",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/393a107b-669d-4e64-9b1f-6fc06e5b858b/Classic_ROCK.png"
+      },
+      "61aaa014784a2161d3caf7fd": {
+        "id": "635177ecff6cd5445d7f9b0b-61aaa014784a2161d3caf7fd",
+        "gridKey": "61aaa014784a2161d3caf7fd",
+        "name": "Hit List",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d6d559f3-6a3d-4ce0-839e-55681e4a7928/Hit_List.png"
+      },
+      "62ee784852f7d73061eec493": {
+        "id": "635177ecff6cd5445d7f9b0b-62ee784852f7d73061eec493",
+        "gridKey": "62ee784852f7d73061eec493",
+        "name": "Smooth Jazz",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/42ab39da-78b9-443f-9ba6-d6767a4db372/smooth_jazz.png"
+      },
+      "61aaa17a784a2161d3caf801": {
+        "id": "635177ecff6cd5445d7f9b0b-61aaa17a784a2161d3caf801",
+        "gridKey": "61aaa17a784a2161d3caf801",
+        "name": "Stingray Soul Storm",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/45da3b94-2c9d-453d-ab75-692b36245244/13212_SM_Plex_Logos_Soul-Storm_1500x1000_V01-white_-_Olivia_bronfman.png"
+      },
+      "62d7f68fb19cbf65dc7bef7d": {
+        "id": "635177ecff6cd5445d7f9b0b-62d7f68fb19cbf65dc7bef7d",
+        "gridKey": "62d7f68fb19cbf65dc7bef7d",
+        "name": "Stingray Classica Stream",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/48c0b1e3e9ef43979ca3e055e2ed3409.png"
+      },
+      "62f11395586633e88e3a3274": {
+        "id": "635177ecff6cd5445d7f9b0b-62f11395586633e88e3a3274",
+        "gridKey": "62f11395586633e88e3a3274",
+        "name": "The Spa",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/59eb2e05-e614-4880-a463-5cb254800db9/SPA.png"
+      },
+      "62ee7992271f393d2d9f709c": {
+        "id": "635177ecff6cd5445d7f9b0b-62ee7992271f393d2d9f709c",
+        "gridKey": "62ee7992271f393d2d9f709c",
+        "name": "Pop Adult",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/050c6ca4-f732-4d97-aa14-0ed9fe3d2d36/pop_adult.png"
+      },
+      "62ee76b5271f393d2d9f709a": {
+        "id": "635177ecff6cd5445d7f9b0b-62ee76b5271f393d2d9f709a",
+        "gridKey": "62ee76b5271f393d2d9f709a",
+        "name": "Easy Listening",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png"
+      },
+      "68e9436dda6bb987138625c7": {
+        "id": "635177ecff6cd5445d7f9b0b-68e9436dda6bb987138625c7",
+        "gridKey": "68e9436dda6bb987138625c7",
+        "name": "Metal.Rocks",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/4171a6a6-6d73-481a-ad91-15166befee06/Channel_Logo_MetalRocks_Color_-_Ricardo_RivasRDX.png"
+      }
+    },
+    "uk": {
+      "68965bb7e4a79cd0c3f845d8": {
+        "id": "64305451fc3be5947773c339-68965bb7e4a79cd0c3f845d8",
+        "gridKey": "68965bb7e4a79cd0c3f845d8",
+        "name": "XITE Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/5481be7b-b11a-4e5f-b749-da4c50c93cc6/xitehits_logo_WHTArlette_FiranRDX2.png"
+      },
+      "66be8cd4871131188099527e": {
+        "id": "64305451fc3be5947773c339-66be8cd4871131188099527e",
+        "gridKey": "66be8cd4871131188099527e",
+        "name": "TRACE UK",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/23feecc3-94f6-49b7-98e6-1828f42695ea/1500X1000_PNG_w_transparent_background__Logo_suitable_for_dark_backgrounds__-_Pierre_Gournay.png"
+      },
+      "62d7f68fb19cbf65dc7bef7c": {
+        "id": "64305451fc3be5947773c339-62d7f68fb19cbf65dc7bef7c",
+        "gridKey": "62d7f68fb19cbf65dc7bef7c",
+        "name": "Qello Concerts",
+        "logo": "https://provider-static.plex.tv/2/epg/channels/logos/gracenote/26655d04221a66d105b317c0bba65113.png"
+      },
+      "6aaa1f33083227098739435d": {
+        "id": "64305451fc3be5947773c339-6aaa1f33083227098739435d",
+        "gridKey": "6aaa1f33083227098739435d",
+        "name": "VEEPS Concert Pass",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/6fba9fc8-1826-423c-9924-655ebbfd3066/VEEPS_Concert_Pass_1920x1080_ColorWHT_REDRDX.png"
+      },
+      "60d4edd7b2fdec002c14112d": {
+        "id": "64305451fc3be5947773c339-60d4edd7b2fdec002c14112d",
+        "gridKey": "60d4edd7b2fdec002c14112d",
+        "name": "NEW K-POP",
+        "logo": "https://provider-static.plex.tv/epg/images/ott_channels/logos/newkpop_logo_dark_v2.png"
+      },
+      "62ee74af52f7d73061eec491": {
+        "id": "64305451fc3be5947773c339-62ee74af52f7d73061eec491",
+        "gridKey": "62ee74af52f7d73061eec491",
+        "name": "Euro Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/97cac846-984e-4fdc-881a-6d4201d3849f/Euro_hits.png"
+      },
+      "61aa9f50784a2161d3caf7fb": {
+        "id": "64305451fc3be5947773c339-61aa9f50784a2161d3caf7fb",
+        "gridKey": "61aa9f50784a2161d3caf7fb",
+        "name": "Remember the ‘80s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b0655223-8876-4ca6-be40-7886947328d8/remember_the_80s.png"
+      },
+      "62ee7ae2271f393d2d9f709e": {
+        "id": "64305451fc3be5947773c339-62ee7ae2271f393d2d9f709e",
+        "gridKey": "62ee7ae2271f393d2d9f709e",
+        "name": "Hip-Hop/R&B",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/2693c8ce-05be-463b-894e-62e3a1f3b834/hip_hop_r_n_b_rdx.png"
+      },
+      "62fbf197c67d52bddf74cc87": {
+        "id": "64305451fc3be5947773c339-62fbf197c67d52bddf74cc87",
+        "gridKey": "62fbf197c67d52bddf74cc87",
+        "name": "Movie Music by Stingray",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a28301e1-00c2-4783-9a44-1e822be96cb9/11810_MMS_Plex-TV_Channel-Logo_1500x1000_V01-Color-Rev.png"
+      },
+      "60b0f65c0c8ffb002c821a75": {
+        "id": "64305451fc3be5947773c339-60b0f65c0c8ffb002c821a75",
+        "gridKey": "60b0f65c0c8ffb002c821a75",
+        "name": "Qwest TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9625dc39-aca4-4f28-91ca-e2b61c6c726a/Channel_Hero_Logo_-_1500x1000.png"
+      },
+      "62ee784852f7d73061eec493": {
+        "id": "64305451fc3be5947773c339-62ee784852f7d73061eec493",
+        "gridKey": "62ee784852f7d73061eec493",
+        "name": "Smooth Jazz",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/42ab39da-78b9-443f-9ba6-d6767a4db372/smooth_jazz.png"
+      },
+      "61aaa0cc784a2161d3caf7ff": {
+        "id": "64305451fc3be5947773c339-61aaa0cc784a2161d3caf7ff",
+        "gridKey": "61aaa0cc784a2161d3caf7ff",
+        "name": "Classic Rock",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/393a107b-669d-4e64-9b1f-6fc06e5b858b/Classic_ROCK.png"
+      },
+      "62f13eeded056a1db9ef3d54": {
+        "id": "64305451fc3be5947773c339-62f13eeded056a1db9ef3d54",
+        "gridKey": "62f13eeded056a1db9ef3d54",
+        "name": "Nothin' But 90s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d5318898-f807-4c7f-b2b4-c4173aaae1ea/Nothin_But_90s.png"
+      },
+      "62efbb8652f7d73061eec498": {
+        "id": "64305451fc3be5947773c339-62efbb8652f7d73061eec498",
+        "gridKey": "62efbb8652f7d73061eec498",
+        "name": "Alternative",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/bf09a995-48fe-45f6-abb3-56b442494c12/Rock_alternatives_Rdx.png"
+      },
+      "61aa97d4113e1e5137fd5325": {
+        "id": "64305451fc3be5947773c339-61aa97d4113e1e5137fd5325",
+        "gridKey": "61aa97d4113e1e5137fd5325",
+        "name": "Greatest Holiday Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9dcf883f-642f-4a03-bc1b-4dfeb845b99e/13895_SM_Plex_Logos_GreatestHolidayHits_1500x1000_Dark-Background.png"
+      },
+      "61aaa014784a2161d3caf7fd": {
+        "id": "64305451fc3be5947773c339-61aaa014784a2161d3caf7fd",
+        "gridKey": "61aaa014784a2161d3caf7fd",
+        "name": "Hit List",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d6d559f3-6a3d-4ce0-839e-55681e4a7928/Hit_List.png"
+      },
+      "6322658be67cf9cd9011fcda": {
+        "id": "64305451fc3be5947773c339-6322658be67cf9cd9011fcda",
+        "gridKey": "6322658be67cf9cd9011fcda",
+        "name": "TRACE Urban",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png"
+      },
+      "62f15810a3ffe928ef806c75": {
+        "id": "64305451fc3be5947773c339-62f15810a3ffe928ef806c75",
+        "gridKey": "62f15810a3ffe928ef806c75",
+        "name": "Flashback 70s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/32c9c7ca-8544-4434-92c5-9a5dd9577746/flashback_70srdx.png"
+      },
+      "62d7f68fb19cbf65dc7bef7d": {
+        "id": "64305451fc3be5947773c339-62d7f68fb19cbf65dc7bef7d",
+        "gridKey": "62d7f68fb19cbf65dc7bef7d",
+        "name": "Stingray Classica Stream",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/48c0b1e3e9ef43979ca3e055e2ed3409.png"
+      },
+      "62f11395586633e88e3a3274": {
+        "id": "64305451fc3be5947773c339-62f11395586633e88e3a3274",
+        "gridKey": "62f11395586633e88e3a3274",
+        "name": "The Spa",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/59eb2e05-e614-4880-a463-5cb254800db9/SPA.png"
+      },
+      "62ee7992271f393d2d9f709c": {
+        "id": "64305451fc3be5947773c339-62ee7992271f393d2d9f709c",
+        "gridKey": "62ee7992271f393d2d9f709c",
+        "name": "Pop Adult",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/050c6ca4-f732-4d97-aa14-0ed9fe3d2d36/pop_adult.png"
+      },
+      "62ee6eae271f393d2d9f7096": {
+        "id": "64305451fc3be5947773c339-62ee6eae271f393d2d9f7096",
+        "gridKey": "62ee6eae271f393d2d9f7096",
+        "name": "Today's K-Pop",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9508b18a-0b6a-4281-888a-bde4bbfe10cd/Todays_K_Pop.png"
+      },
+      "63226c03e67cf9cd9011fcdf": {
+        "id": "64305451fc3be5947773c339-63226c03e67cf9cd9011fcdf",
+        "gridKey": "63226c03e67cf9cd9011fcdf",
+        "name": "TRACE Latina",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png"
+      },
+      "6329474265c8569187176338": {
+        "id": "64305451fc3be5947773c339-6329474265c8569187176338",
+        "gridKey": "6329474265c8569187176338",
+        "name": "TRACE Brazuca",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/db23a2fc-104e-4ef8-8356-6a4d87ed1a46/trace_brazuca_dark_-_Nathan_BECKER__1_.png"
+      },
+      "62d7f6904d0067dd4d60d0de": {
+        "id": "64305451fc3be5947773c339-62d7f6904d0067dd4d60d0de",
+        "gridKey": "62d7f6904d0067dd4d60d0de",
+        "name": "Stingray Karaoke",
+        "logo": "https://provider-static.plex.tv/9/epg/channels/logos/gracenote/9d4554d270d89a20e7cfbcbc6dd87c25.png"
+      },
+      "62ee76b5271f393d2d9f709a": {
+        "id": "64305451fc3be5947773c339-62ee76b5271f393d2d9f709a",
+        "gridKey": "62ee76b5271f393d2d9f709a",
+        "name": "Easy Listening",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png"
+      },
+      "62ee72cc271f393d2d9f7098": {
+        "id": "64305451fc3be5947773c339-62ee72cc271f393d2d9f7098",
+        "gridKey": "62ee72cc271f393d2d9f7098",
+        "name": "Y2K",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ca8ce15a-6f58-4602-9d8c-d66bb894d7a2/Y2K.png"
+      },
+      "62efba6588a16bb7d6b6fb58": {
+        "id": "64305451fc3be5947773c339-62efba6588a16bb7d6b6fb58",
+        "gridKey": "62efba6588a16bb7d6b6fb58",
+        "name": "Éxitos del Momento",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/db81c10a-93cb-4966-ae48-5e3f0f741110/Exitos_Del_momento.png"
+      },
+      "61aa9e73784a2161d3caf7f9": {
+        "id": "64305451fc3be5947773c339-61aa9e73784a2161d3caf7f9",
+        "gridKey": "61aa9e73784a2161d3caf7f9",
+        "name": "Stingray Hot Country",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/21cb88d9-8ca5-4a3c-b8dc-ca5b42ed351d/13212_SM_Plex_Logos_Hot-Country_1500x1000_V01-white_-_Olivia_bronfman.png"
+      },
+      "61aaa17a784a2161d3caf801": {
+        "id": "64305451fc3be5947773c339-61aaa17a784a2161d3caf801",
+        "gridKey": "61aaa17a784a2161d3caf801",
+        "name": "Stingray Soul Storm",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/45da3b94-2c9d-453d-ab75-692b36245244/13212_SM_Plex_Logos_Soul-Storm_1500x1000_V01-white_-_Olivia_bronfman.png"
+      },
+      "68e9436dda6bb987138625c7": {
+        "id": "64305451fc3be5947773c339-68e9436dda6bb987138625c7",
+        "gridKey": "68e9436dda6bb987138625c7",
+        "name": "Metal.Rocks",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/4171a6a6-6d73-481a-ad91-15166befee06/Channel_Logo_MetalRocks_Color_-_Ricardo_RivasRDX.png"
+      }
+    },
+    "ca": {
+      "5fe27da28c198b002d179199": {
+        "id": "647f8d22a2fc3fadb4721685-5fe27da28c198b002d179199",
+        "gridKey": "5fe27da28c198b002d179199",
+        "name": "Qello Concerts",
+        "logo": "https://provider-static.plex.tv/2/epg/channels/logos/gracenote/2776f5f6ea5b97b45d515c603a1e810f.png"
+      },
+      "62fbf197c67d52bddf74cc87": {
+        "id": "647f8d22a2fc3fadb4721685-62fbf197c67d52bddf74cc87",
+        "gridKey": "62fbf197c67d52bddf74cc87",
+        "name": "Movie Music by Stingray",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a28301e1-00c2-4783-9a44-1e822be96cb9/11810_MMS_Plex-TV_Channel-Logo_1500x1000_V01-Color-Rev.png"
+      },
+      "62d7f68fb19cbf65dc7bef7d": {
+        "id": "647f8d22a2fc3fadb4721685-62d7f68fb19cbf65dc7bef7d",
+        "gridKey": "62d7f68fb19cbf65dc7bef7d",
+        "name": "Stingray Classica Stream",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/48c0b1e3e9ef43979ca3e055e2ed3409.png"
+      },
+      "60b0f65c0c8ffb002c821a75": {
+        "id": "647f8d22a2fc3fadb4721685-60b0f65c0c8ffb002c821a75",
+        "gridKey": "60b0f65c0c8ffb002c821a75",
+        "name": "Qwest TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9625dc39-aca4-4f28-91ca-e2b61c6c726a/Channel_Hero_Logo_-_1500x1000.png"
+      },
+      "6aaa1f33083227098739435d": {
+        "id": "647f8d22a2fc3fadb4721685-6aaa1f33083227098739435d",
+        "gridKey": "6aaa1f33083227098739435d",
+        "name": "VEEPS Concert Pass",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/6fba9fc8-1826-423c-9924-655ebbfd3066/VEEPS_Concert_Pass_1920x1080_ColorWHT_REDRDX.png"
+      },
+      "60d4edd7b2fdec002c14112d": {
+        "id": "647f8d22a2fc3fadb4721685-60d4edd7b2fdec002c14112d",
+        "gridKey": "60d4edd7b2fdec002c14112d",
+        "name": "NEW K-POP",
+        "logo": "https://provider-static.plex.tv/epg/images/ott_channels/logos/newkpop_logo_dark_v2.png"
+      },
+      "61aa97d4113e1e5137fd5325": {
+        "id": "647f8d22a2fc3fadb4721685-61aa97d4113e1e5137fd5325",
+        "gridKey": "61aa97d4113e1e5137fd5325",
+        "name": "Greatest Holiday Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9dcf883f-642f-4a03-bc1b-4dfeb845b99e/13895_SM_Plex_Logos_GreatestHolidayHits_1500x1000_Dark-Background.png"
+      },
+      "688002cd996f1a2fb393a6e3": {
+        "id": "647f8d22a2fc3fadb4721685-688002cd996f1a2fb393a6e3",
+        "gridKey": "688002cd996f1a2fb393a6e3",
+        "name": "XITE Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b79c1102-0a7d-4310-a0df-6cbe6fb660e2/xitehits_logo_WHITE_-_Arlette_FiranRDX2.png"
+      },
+      "62f15810a3ffe928ef806c75": {
+        "id": "647f8d22a2fc3fadb4721685-62f15810a3ffe928ef806c75",
+        "gridKey": "62f15810a3ffe928ef806c75",
+        "name": "Flashback 70s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/32c9c7ca-8544-4434-92c5-9a5dd9577746/flashback_70srdx.png"
+      },
+      "688005bc015fe7e375a1a0aa": {
+        "id": "647f8d22a2fc3fadb4721685-688005bc015fe7e375a1a0aa",
+        "gridKey": "688005bc015fe7e375a1a0aa",
+        "name": "XITE 60s & 70s Groove",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8889551a-8796-41d0-b6b5-c7fad08fb62e/xite60s70sgroove_logo_WHT-_Arlette_FiranRDX.png"
+      },
+      "62f13eeded056a1db9ef3d54": {
+        "id": "647f8d22a2fc3fadb4721685-62f13eeded056a1db9ef3d54",
+        "gridKey": "62f13eeded056a1db9ef3d54",
+        "name": "Nothin' But 90s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d5318898-f807-4c7f-b2b4-c4173aaae1ea/Nothin_But_90s.png"
+      },
+      "62f11395586633e88e3a3274": {
+        "id": "647f8d22a2fc3fadb4721685-62f11395586633e88e3a3274",
+        "gridKey": "62f11395586633e88e3a3274",
+        "name": "The Spa",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/59eb2e05-e614-4880-a463-5cb254800db9/SPA.png"
+      },
+      "62efbb8652f7d73061eec498": {
+        "id": "647f8d22a2fc3fadb4721685-62efbb8652f7d73061eec498",
+        "gridKey": "62efbb8652f7d73061eec498",
+        "name": "Alternative",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/bf09a995-48fe-45f6-abb3-56b442494c12/Rock_alternatives_Rdx.png"
+      },
+      "61aa9e73784a2161d3caf7f9": {
+        "id": "647f8d22a2fc3fadb4721685-61aa9e73784a2161d3caf7f9",
+        "gridKey": "61aa9e73784a2161d3caf7f9",
+        "name": "Stingray Hot Country",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/21cb88d9-8ca5-4a3c-b8dc-ca5b42ed351d/13212_SM_Plex_Logos_Hot-Country_1500x1000_V01-white_-_Olivia_bronfman.png"
+      },
+      "688945673b7708975e7c07e5": {
+        "id": "647f8d22a2fc3fadb4721685-688945673b7708975e7c07e5",
+        "gridKey": "688945673b7708975e7c07e5",
+        "name": "XITE Country Today",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/2406e27a-3e83-407c-96e8-2426335732e8/xitecountrytoday_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "688d399a8ceaa3681d9425d3": {
+        "id": "647f8d22a2fc3fadb4721685-688d399a8ceaa3681d9425d3",
+        "gridKey": "688d399a8ceaa3681d9425d3",
+        "name": "XITE Classic Country",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/511ebc88-a7f7-4f6d-85ff-38c849bbb4a3/xiteclassiccountry_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "62ee7ae2271f393d2d9f709e": {
+        "id": "647f8d22a2fc3fadb4721685-62ee7ae2271f393d2d9f709e",
+        "gridKey": "62ee7ae2271f393d2d9f709e",
+        "name": "Hip-Hop/R&B",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/2693c8ce-05be-463b-894e-62e3a1f3b834/hip_hop_r_n_b_rdx.png"
+      },
+      "68800b694033a6a442ad9239": {
+        "id": "647f8d22a2fc3fadb4721685-68800b694033a6a442ad9239",
+        "gridKey": "68800b694033a6a442ad9239",
+        "name": "XITE Rap Game",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/3118ea3d-f353-4096-9642-afdb2188a0b1/xiterapgame_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68894b6e10df0c242e4136cc": {
+        "id": "647f8d22a2fc3fadb4721685-68894b6e10df0c242e4136cc",
+        "gridKey": "68894b6e10df0c242e4136cc",
+        "name": "XITE Hip-Hop Evolution",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ded154a4-17ee-4e40-b7dc-cb3dc5696a9d/xitehiphopevolution_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68800c6c4033a6a442ad923b": {
+        "id": "647f8d22a2fc3fadb4721685-68800c6c4033a6a442ad923b",
+        "gridKey": "68800c6c4033a6a442ad923b",
+        "name": "XITE R&B Feels",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d66df7c5-ff88-41f0-99a1-2b0e7bb1c129/xiterbfeels_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68800926996f1a2fb393a6e7": {
+        "id": "647f8d22a2fc3fadb4721685-68800926996f1a2fb393a6e7",
+        "gridKey": "68800926996f1a2fb393a6e7",
+        "name": "XITE R&B Classic Jams",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8336dd02-409a-4917-8a7c-773494af97b6/xiterbclassicjams_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68965dc258a6658b3d6a501c": {
+        "id": "647f8d22a2fc3fadb4721685-68965dc258a6658b3d6a501c",
+        "gridKey": "68965dc258a6658b3d6a501c",
+        "name": "XITE Gospel",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/688fbc64-ff4f-4059-888d-9db1a2967ad3/xitechristianhits_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "62ee7992271f393d2d9f709c": {
+        "id": "647f8d22a2fc3fadb4721685-62ee7992271f393d2d9f709c",
+        "gridKey": "62ee7992271f393d2d9f709c",
+        "name": "Pop Adult",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/050c6ca4-f732-4d97-aa14-0ed9fe3d2d36/pop_adult.png"
+      },
+      "62fc0150c67d52bddf74cc89": {
+        "id": "647f8d22a2fc3fadb4721685-62fc0150c67d52bddf74cc89",
+        "gridKey": "62fc0150c67d52bddf74cc89",
+        "name": "Stingray DJAZZ",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/89dfc07c-0399-4e64-b0f5-e2617d410896/Stingray_DJazz_artwork_horizontal_Logo.png"
+      },
+      "62ee784852f7d73061eec493": {
+        "id": "647f8d22a2fc3fadb4721685-62ee784852f7d73061eec493",
+        "gridKey": "62ee784852f7d73061eec493",
+        "name": "Smooth Jazz",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/42ab39da-78b9-443f-9ba6-d6767a4db372/smooth_jazz.png"
+      },
+      "62ee76b5271f393d2d9f709a": {
+        "id": "647f8d22a2fc3fadb4721685-62ee76b5271f393d2d9f709a",
+        "gridKey": "62ee76b5271f393d2d9f709a",
+        "name": "Easy Listening",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png"
+      },
+      "6889467267ddc0ef2cdbf4ff": {
+        "id": "647f8d22a2fc3fadb4721685-6889467267ddc0ef2cdbf4ff",
+        "gridKey": "6889467267ddc0ef2cdbf4ff",
+        "name": "XITE Just Chill",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/927dd614-017d-49dd-9eb9-0ed79d09084e/xitejustchill_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "62ee74af52f7d73061eec491": {
+        "id": "647f8d22a2fc3fadb4721685-62ee74af52f7d73061eec491",
+        "gridKey": "62ee74af52f7d73061eec491",
+        "name": "Euro Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/97cac846-984e-4fdc-881a-6d4201d3849f/Euro_hits.png"
+      },
+      "68800f0c4033a6a442ad923d": {
+        "id": "647f8d22a2fc3fadb4721685-68800f0c4033a6a442ad923d",
+        "gridKey": "68800f0c4033a6a442ad923d",
+        "name": "XITE Reggae Vibes",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c7506335-967f-46a9-917a-2a35475cd96c/xitereggaevibes_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "62ee72cc271f393d2d9f7098": {
+        "id": "647f8d22a2fc3fadb4721685-62ee72cc271f393d2d9f7098",
+        "gridKey": "62ee72cc271f393d2d9f7098",
+        "name": "Y2K",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ca8ce15a-6f58-4602-9d8c-d66bb894d7a2/Y2K.png"
+      },
+      "62ee6eae271f393d2d9f7096": {
+        "id": "647f8d22a2fc3fadb4721685-62ee6eae271f393d2d9f7096",
+        "gridKey": "62ee6eae271f393d2d9f7096",
+        "name": "Today's K-Pop",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9508b18a-0b6a-4281-888a-bde4bbfe10cd/Todays_K_Pop.png"
+      },
+      "68894a9267ddc0ef2cdbf503": {
+        "id": "647f8d22a2fc3fadb4721685-68894a9267ddc0ef2cdbf503",
+        "gridKey": "68894a9267ddc0ef2cdbf503",
+        "name": "XITE The Beatles",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a14a2b6-b69c-4609-92f0-386b6042136c/Platform_XITE_Logo_Artwork_Beatles_whiteRDX.png"
+      },
+      "61aa9f50784a2161d3caf7fb": {
+        "id": "647f8d22a2fc3fadb4721685-61aa9f50784a2161d3caf7fb",
+        "gridKey": "61aa9f50784a2161d3caf7fb",
+        "name": "Remember the ‘80s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b0655223-8876-4ca6-be40-7886947328d8/remember_the_80s.png"
+      },
+      "688006e7015fe7e375a1a0ac": {
+        "id": "647f8d22a2fc3fadb4721685-688006e7015fe7e375a1a0ac",
+        "gridKey": "688006e7015fe7e375a1a0ac",
+        "name": "XITE 80s Flashback",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/bf2b581f-5de1-4596-a76e-0123fb6c49b8/xite80sflashback_logo_WHT_Arlette_FiranRDX.png"
+      },
+      "6889430a3b7708975e7c07e3": {
+        "id": "647f8d22a2fc3fadb4721685-6889430a3b7708975e7c07e3",
+        "gridKey": "6889430a3b7708975e7c07e3",
+        "name": "XITE 90s Throwback",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/dede1b4c-26b6-4d1e-a057-cc3d23e5a079/xite90sthrowback_logo_light_-_Arlette_FiraRDXn.png"
+      },
+      "61aaa014784a2161d3caf7fd": {
+        "id": "647f8d22a2fc3fadb4721685-61aaa014784a2161d3caf7fd",
+        "gridKey": "61aaa014784a2161d3caf7fd",
+        "name": "Hit List",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d6d559f3-6a3d-4ce0-839e-55681e4a7928/Hit_List.png"
+      },
+      "61aaa0cc784a2161d3caf7ff": {
+        "id": "647f8d22a2fc3fadb4721685-61aaa0cc784a2161d3caf7ff",
+        "gridKey": "61aaa0cc784a2161d3caf7ff",
+        "name": "Classic Rock",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/393a107b-669d-4e64-9b1f-6fc06e5b858b/Classic_ROCK.png"
+      },
+      "68800806996f1a2fb393a6e5": {
+        "id": "647f8d22a2fc3fadb4721685-68800806996f1a2fb393a6e5",
+        "gridKey": "68800806996f1a2fb393a6e5",
+        "name": "XITE Rock x Metal",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/40b11283-ff2c-4bf3-93a0-3448e10f2b2c/xiterockxmetal_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "61aaa17a784a2161d3caf801": {
+        "id": "647f8d22a2fc3fadb4721685-61aaa17a784a2161d3caf801",
+        "gridKey": "61aaa17a784a2161d3caf801",
+        "name": "Stingray Soul Storm",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/45da3b94-2c9d-453d-ab75-692b36245244/13212_SM_Plex_Logos_Soul-Storm_1500x1000_V01-white_-_Olivia_bronfman.png"
+      },
+      "68894c4890f994b93a68c1b0": {
+        "id": "647f8d22a2fc3fadb4721685-68894c4890f994b93a68c1b0",
+        "gridKey": "68894c4890f994b93a68c1b0",
+        "name": "XITE Christian Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/02bfaae2-00be-4820-bc4f-5bbdb6efd484/xitechristianhits_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "62efba6588a16bb7d6b6fb58": {
+        "id": "647f8d22a2fc3fadb4721685-62efba6588a16bb7d6b6fb58",
+        "gridKey": "62efba6588a16bb7d6b6fb58",
+        "name": "Éxitos del Momento",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/db81c10a-93cb-4966-ae48-5e3f0f741110/Exitos_Del_momento.png"
+      },
+      "68800a594033a6a442ad9237": {
+        "id": "647f8d22a2fc3fadb4721685-68800a594033a6a442ad9237",
+        "gridKey": "68800a594033a6a442ad9237",
+        "name": "XITE Siempre Latino",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/35a1d7e4-caa3-477a-b813-90d23a756a16/xitesiemprelatino_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "6889479e67ddc0ef2cdbf501": {
+        "id": "647f8d22a2fc3fadb4721685-6889479e67ddc0ef2cdbf501",
+        "gridKey": "6889479e67ddc0ef2cdbf501",
+        "name": "XITE Nuevo Latino",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/25aac646-3806-4e44-b1aa-cd8e3407f3c3/xitenuevolatino_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68e9436dda6bb987138625c7": {
+        "id": "647f8d22a2fc3fadb4721685-68e9436dda6bb987138625c7",
+        "gridKey": "68e9436dda6bb987138625c7",
+        "name": "Metal.Rocks",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/4171a6a6-6d73-481a-ad91-15166befee06/Channel_Logo_MetalRocks_Color_-_Ricardo_RivasRDX.png"
+      },
+      "63226c03e67cf9cd9011fcdf": {
+        "id": "647f8d22a2fc3fadb4721685-63226c03e67cf9cd9011fcdf",
+        "gridKey": "63226c03e67cf9cd9011fcdf",
+        "name": "TRACE Latina",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png"
+      },
+      "5fc705e47c6557002ee1e769": {
+        "id": "647f8d22a2fc3fadb4721685-5fc705e47c6557002ee1e769",
+        "gridKey": "5fc705e47c6557002ee1e769",
+        "name": "Tarima TV",
+        "logo": "https://provider-static.plex.tv/d/epg/channels/logos/gracenote/d62015bd6ac8210dd3c09b87410367fd.png"
+      },
+      "6322658be67cf9cd9011fcda": {
+        "id": "647f8d22a2fc3fadb4721685-6322658be67cf9cd9011fcda",
+        "gridKey": "6322658be67cf9cd9011fcda",
+        "name": "TRACE Urban",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png"
+      },
+      "6329474265c8569187176338": {
+        "id": "647f8d22a2fc3fadb4721685-6329474265c8569187176338",
+        "gridKey": "6329474265c8569187176338",
+        "name": "TRACE Brazuca",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/db23a2fc-104e-4ef8-8356-6a4d87ed1a46/trace_brazuca_dark_-_Nathan_BECKER__1_.png"
+      },
+      "5fc705daa2236e002d69f108": {
+        "id": "647f8d22a2fc3fadb4721685-5fc705daa2236e002d69f108",
+        "gridKey": "5fc705daa2236e002d69f108",
+        "name": "Stingray Karaoke",
+        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/fa59a795c6c71d529187195b38114659.png"
+      },
+      "66be8cd4871131188099527e": {
+        "id": "647f8d22a2fc3fadb4721685-66be8cd4871131188099527e",
+        "gridKey": "66be8cd4871131188099527e",
+        "name": "TRACE UK",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/23feecc3-94f6-49b7-98e6-1828f42695ea/1500X1000_PNG_w_transparent_background__Logo_suitable_for_dark_backgrounds__-_Pierre_Gournay.png"
+      }
+    },
+    "us": {
+      "60d4edd7b2fdec002c14112d": {
+        "id": "6a1610bebdf296985fd95603-60d4edd7b2fdec002c14112d",
+        "gridKey": "60d4edd7b2fdec002c14112d",
+        "name": "NEW K-POP",
+        "logo": "https://provider-static.plex.tv/epg/images/ott_channels/logos/newkpop_logo_dark_v2.png"
+      },
+      "5fe27da28c198b002d179199": {
+        "id": "6a1610bebdf296985fd95603-5fe27da28c198b002d179199",
+        "gridKey": "5fe27da28c198b002d179199",
+        "name": "Qello Concerts",
+        "logo": "https://provider-static.plex.tv/2/epg/channels/logos/gracenote/2776f5f6ea5b97b45d515c603a1e810f.png"
+      },
+      "60b0f65c0c8ffb002c821a75": {
+        "id": "6a1610bebdf296985fd95603-60b0f65c0c8ffb002c821a75",
+        "gridKey": "60b0f65c0c8ffb002c821a75",
+        "name": "Qwest TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9625dc39-aca4-4f28-91ca-e2b61c6c726a/Channel_Hero_Logo_-_1500x1000.png"
+      },
+      "62fbf197c67d52bddf74cc87": {
+        "id": "6a1610bebdf296985fd95603-62fbf197c67d52bddf74cc87",
+        "gridKey": "62fbf197c67d52bddf74cc87",
+        "name": "Movie Music by Stingray",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a28301e1-00c2-4783-9a44-1e822be96cb9/11810_MMS_Plex-TV_Channel-Logo_1500x1000_V01-Color-Rev.png"
+      },
+      "61aa97d4113e1e5137fd5325": {
+        "id": "6a1610bebdf296985fd95603-61aa97d4113e1e5137fd5325",
+        "gridKey": "61aa97d4113e1e5137fd5325",
+        "name": "Greatest Holiday Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9dcf883f-642f-4a03-bc1b-4dfeb845b99e/13895_SM_Plex_Logos_GreatestHolidayHits_1500x1000_Dark-Background.png"
+      },
+      "6aaa1f33083227098739435d": {
+        "id": "6a1610bebdf296985fd95603-6aaa1f33083227098739435d",
+        "gridKey": "6aaa1f33083227098739435d",
+        "name": "VEEPS Concert Pass",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/6fba9fc8-1826-423c-9924-655ebbfd3066/VEEPS_Concert_Pass_1920x1080_ColorWHT_REDRDX.png"
+      },
+      "62ee6eae271f393d2d9f7096": {
+        "id": "6a1610bebdf296985fd95603-62ee6eae271f393d2d9f7096",
+        "gridKey": "62ee6eae271f393d2d9f7096",
+        "name": "Today's K-Pop",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9508b18a-0b6a-4281-888a-bde4bbfe10cd/Todays_K_Pop.png"
+      },
+      "688006e7015fe7e375a1a0ac": {
+        "id": "6a1610bebdf296985fd95603-688006e7015fe7e375a1a0ac",
+        "gridKey": "688006e7015fe7e375a1a0ac",
+        "name": "XITE 80s Flashback",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/bf2b581f-5de1-4596-a76e-0123fb6c49b8/xite80sflashback_logo_WHT_Arlette_FiranRDX.png"
+      },
+      "68800806996f1a2fb393a6e5": {
+        "id": "6a1610bebdf296985fd95603-68800806996f1a2fb393a6e5",
+        "gridKey": "68800806996f1a2fb393a6e5",
+        "name": "XITE Rock x Metal",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/40b11283-ff2c-4bf3-93a0-3448e10f2b2c/xiterockxmetal_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "6889430a3b7708975e7c07e3": {
+        "id": "6a1610bebdf296985fd95603-6889430a3b7708975e7c07e3",
+        "gridKey": "6889430a3b7708975e7c07e3",
+        "name": "XITE 90s Throwback",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/dede1b4c-26b6-4d1e-a057-cc3d23e5a079/xite90sthrowback_logo_light_-_Arlette_FiraRDXn.png"
+      },
+      "61aaa0cc784a2161d3caf7ff": {
+        "id": "6a1610bebdf296985fd95603-61aaa0cc784a2161d3caf7ff",
+        "gridKey": "61aaa0cc784a2161d3caf7ff",
+        "name": "Classic Rock",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/393a107b-669d-4e64-9b1f-6fc06e5b858b/Classic_ROCK.png"
+      },
+      "62ee784852f7d73061eec493": {
+        "id": "6a1610bebdf296985fd95603-62ee784852f7d73061eec493",
+        "gridKey": "62ee784852f7d73061eec493",
+        "name": "Smooth Jazz",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/42ab39da-78b9-443f-9ba6-d6767a4db372/smooth_jazz.png"
+      },
+      "62efbb8652f7d73061eec498": {
+        "id": "6a1610bebdf296985fd95603-62efbb8652f7d73061eec498",
+        "gridKey": "62efbb8652f7d73061eec498",
+        "name": "Alternative",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/bf09a995-48fe-45f6-abb3-56b442494c12/Rock_alternatives_Rdx.png"
+      },
+      "62f15810a3ffe928ef806c75": {
+        "id": "6a1610bebdf296985fd95603-62f15810a3ffe928ef806c75",
+        "gridKey": "62f15810a3ffe928ef806c75",
+        "name": "Flashback 70s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/32c9c7ca-8544-4434-92c5-9a5dd9577746/flashback_70srdx.png"
+      },
+      "61aa9f50784a2161d3caf7fb": {
+        "id": "6a1610bebdf296985fd95603-61aa9f50784a2161d3caf7fb",
+        "gridKey": "61aa9f50784a2161d3caf7fb",
+        "name": "Remember the ‘80s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b0655223-8876-4ca6-be40-7886947328d8/remember_the_80s.png"
+      },
+      "67cbd3318fe3ca436b8b0496": {
+        "id": "6a1610bebdf296985fd95603-67cbd3318fe3ca436b8b0496",
+        "gridKey": "67cbd3318fe3ca436b8b0496",
+        "name": "FilmRise Music",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/493ff5ec-3bb1-466b-bc61-8dc7013f8cb0/FilmRise_Music_1500x1000_logo_light.png"
+      },
+      "62f13eeded056a1db9ef3d54": {
+        "id": "6a1610bebdf296985fd95603-62f13eeded056a1db9ef3d54",
+        "gridKey": "62f13eeded056a1db9ef3d54",
+        "name": "Nothin' But 90s",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d5318898-f807-4c7f-b2b4-c4173aaae1ea/Nothin_But_90s.png"
+      },
+      "64e4084bb5fc5e016613edd4": {
+        "id": "6a1610bebdf296985fd95603-64e4084bb5fc5e016613edd4",
+        "gridKey": "64e4084bb5fc5e016613edd4",
+        "name": "SPIN",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/521ef118-0e08-4a18-a2bd-dcca1119f81c/SPIN_circle_logo_white_attributionrdxv2.png"
+      },
+      "688945673b7708975e7c07e5": {
+        "id": "6a1610bebdf296985fd95603-688945673b7708975e7c07e5",
+        "gridKey": "688945673b7708975e7c07e5",
+        "name": "XITE Country Today",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/2406e27a-3e83-407c-96e8-2426335732e8/xitecountrytoday_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "688d399a8ceaa3681d9425d3": {
+        "id": "6a1610bebdf296985fd95603-688d399a8ceaa3681d9425d3",
+        "gridKey": "688d399a8ceaa3681d9425d3",
+        "name": "XITE Classic Country",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/511ebc88-a7f7-4f6d-85ff-38c849bbb4a3/xiteclassiccountry_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "62f11395586633e88e3a3274": {
+        "id": "6a1610bebdf296985fd95603-62f11395586633e88e3a3274",
+        "gridKey": "62f11395586633e88e3a3274",
+        "name": "The Spa",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/59eb2e05-e614-4880-a463-5cb254800db9/SPA.png"
+      },
+      "688005bc015fe7e375a1a0aa": {
+        "id": "6a1610bebdf296985fd95603-688005bc015fe7e375a1a0aa",
+        "gridKey": "688005bc015fe7e375a1a0aa",
+        "name": "XITE 60s & 70s Groove",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8889551a-8796-41d0-b6b5-c7fad08fb62e/xite60s70sgroove_logo_WHT-_Arlette_FiranRDX.png"
+      },
+      "61aaa014784a2161d3caf7fd": {
+        "id": "6a1610bebdf296985fd95603-61aaa014784a2161d3caf7fd",
+        "gridKey": "61aaa014784a2161d3caf7fd",
+        "name": "Hit List",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d6d559f3-6a3d-4ce0-839e-55681e4a7928/Hit_List.png"
+      },
+      "62ee7ae2271f393d2d9f709e": {
+        "id": "6a1610bebdf296985fd95603-62ee7ae2271f393d2d9f709e",
+        "gridKey": "62ee7ae2271f393d2d9f709e",
+        "name": "Hip-Hop/R&B",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/2693c8ce-05be-463b-894e-62e3a1f3b834/hip_hop_r_n_b_rdx.png"
+      },
+      "61aa9e73784a2161d3caf7f9": {
+        "id": "6a1610bebdf296985fd95603-61aa9e73784a2161d3caf7f9",
+        "gridKey": "61aa9e73784a2161d3caf7f9",
+        "name": "Stingray Hot Country",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/21cb88d9-8ca5-4a3c-b8dc-ca5b42ed351d/13212_SM_Plex_Logos_Hot-Country_1500x1000_V01-white_-_Olivia_bronfman.png"
+      },
+      "688002cd996f1a2fb393a6e3": {
+        "id": "6a1610bebdf296985fd95603-688002cd996f1a2fb393a6e3",
+        "gridKey": "688002cd996f1a2fb393a6e3",
+        "name": "XITE Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b79c1102-0a7d-4310-a0df-6cbe6fb660e2/xitehits_logo_WHITE_-_Arlette_FiranRDX2.png"
+      },
+      "68800c6c4033a6a442ad923b": {
+        "id": "6a1610bebdf296985fd95603-68800c6c4033a6a442ad923b",
+        "gridKey": "68800c6c4033a6a442ad923b",
+        "name": "XITE R&B Feels",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d66df7c5-ff88-41f0-99a1-2b0e7bb1c129/xiterbfeels_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "62ee74af52f7d73061eec491": {
+        "id": "6a1610bebdf296985fd95603-62ee74af52f7d73061eec491",
+        "gridKey": "62ee74af52f7d73061eec491",
+        "name": "Euro Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/97cac846-984e-4fdc-881a-6d4201d3849f/Euro_hits.png"
+      },
+      "68e9436dda6bb987138625c7": {
+        "id": "6a1610bebdf296985fd95603-68e9436dda6bb987138625c7",
+        "gridKey": "68e9436dda6bb987138625c7",
+        "name": "Metal.Rocks",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/4171a6a6-6d73-481a-ad91-15166befee06/Channel_Logo_MetalRocks_Color_-_Ricardo_RivasRDX.png"
+      },
+      "62d7f68fb19cbf65dc7bef7d": {
+        "id": "6a1610bebdf296985fd95603-62d7f68fb19cbf65dc7bef7d",
+        "gridKey": "62d7f68fb19cbf65dc7bef7d",
+        "name": "Stingray Classica Stream",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/48c0b1e3e9ef43979ca3e055e2ed3409.png"
+      },
+      "68800926996f1a2fb393a6e7": {
+        "id": "6a1610bebdf296985fd95603-68800926996f1a2fb393a6e7",
+        "gridKey": "68800926996f1a2fb393a6e7",
+        "name": "XITE R&B Classic Jams",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8336dd02-409a-4917-8a7c-773494af97b6/xiterbclassicjams_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "6322658be67cf9cd9011fcda": {
+        "id": "6a1610bebdf296985fd95603-6322658be67cf9cd9011fcda",
+        "gridKey": "6322658be67cf9cd9011fcda",
+        "name": "TRACE Urban",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png"
+      },
+      "5fc705e47c6557002ee1e769": {
+        "id": "6a1610bebdf296985fd95603-5fc705e47c6557002ee1e769",
+        "gridKey": "5fc705e47c6557002ee1e769",
+        "name": "Tarima TV",
+        "logo": "https://provider-static.plex.tv/d/epg/channels/logos/gracenote/d62015bd6ac8210dd3c09b87410367fd.png"
+      },
+      "68800b694033a6a442ad9239": {
+        "id": "6a1610bebdf296985fd95603-68800b694033a6a442ad9239",
+        "gridKey": "68800b694033a6a442ad9239",
+        "name": "XITE Rap Game",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/3118ea3d-f353-4096-9642-afdb2188a0b1/xiterapgame_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68894b6e10df0c242e4136cc": {
+        "id": "6a1610bebdf296985fd95603-68894b6e10df0c242e4136cc",
+        "gridKey": "68894b6e10df0c242e4136cc",
+        "name": "XITE Hip-Hop Evolution",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ded154a4-17ee-4e40-b7dc-cb3dc5696a9d/xitehiphopevolution_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68965dc258a6658b3d6a501c": {
+        "id": "6a1610bebdf296985fd95603-68965dc258a6658b3d6a501c",
+        "gridKey": "68965dc258a6658b3d6a501c",
+        "name": "XITE Gospel",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/688fbc64-ff4f-4059-888d-9db1a2967ad3/xitechristianhits_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "62ee76b5271f393d2d9f709a": {
+        "id": "6a1610bebdf296985fd95603-62ee76b5271f393d2d9f709a",
+        "gridKey": "62ee76b5271f393d2d9f709a",
+        "name": "Easy Listening",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png"
+      },
+      "63226c03e67cf9cd9011fcdf": {
+        "id": "6a1610bebdf296985fd95603-63226c03e67cf9cd9011fcdf",
+        "gridKey": "63226c03e67cf9cd9011fcdf",
+        "name": "TRACE Latina",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png"
+      },
+      "6889467267ddc0ef2cdbf4ff": {
+        "id": "6a1610bebdf296985fd95603-6889467267ddc0ef2cdbf4ff",
+        "gridKey": "6889467267ddc0ef2cdbf4ff",
+        "name": "XITE Just Chill",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/927dd614-017d-49dd-9eb9-0ed79d09084e/xitejustchill_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68894a9267ddc0ef2cdbf503": {
+        "id": "6a1610bebdf296985fd95603-68894a9267ddc0ef2cdbf503",
+        "gridKey": "68894a9267ddc0ef2cdbf503",
+        "name": "XITE The Beatles",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a14a2b6-b69c-4609-92f0-386b6042136c/Platform_XITE_Logo_Artwork_Beatles_whiteRDX.png"
+      },
+      "62ee7992271f393d2d9f709c": {
+        "id": "6a1610bebdf296985fd95603-62ee7992271f393d2d9f709c",
+        "gridKey": "62ee7992271f393d2d9f709c",
+        "name": "Pop Adult",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/050c6ca4-f732-4d97-aa14-0ed9fe3d2d36/pop_adult.png"
+      },
+      "62fc0150c67d52bddf74cc89": {
+        "id": "6a1610bebdf296985fd95603-62fc0150c67d52bddf74cc89",
+        "gridKey": "62fc0150c67d52bddf74cc89",
+        "name": "Stingray DJAZZ",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/89dfc07c-0399-4e64-b0f5-e2617d410896/Stingray_DJazz_artwork_horizontal_Logo.png"
+      },
+      "68800a594033a6a442ad9237": {
+        "id": "6a1610bebdf296985fd95603-68800a594033a6a442ad9237",
+        "gridKey": "68800a594033a6a442ad9237",
+        "name": "XITE Siempre Latino",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/35a1d7e4-caa3-477a-b813-90d23a756a16/xitesiemprelatino_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "6889479e67ddc0ef2cdbf501": {
+        "id": "6a1610bebdf296985fd95603-6889479e67ddc0ef2cdbf501",
+        "gridKey": "6889479e67ddc0ef2cdbf501",
+        "name": "XITE Nuevo Latino",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/25aac646-3806-4e44-b1aa-cd8e3407f3c3/xitenuevolatino_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "61aaa17a784a2161d3caf801": {
+        "id": "6a1610bebdf296985fd95603-61aaa17a784a2161d3caf801",
+        "gridKey": "61aaa17a784a2161d3caf801",
+        "name": "Stingray Soul Storm",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/45da3b94-2c9d-453d-ab75-692b36245244/13212_SM_Plex_Logos_Soul-Storm_1500x1000_V01-white_-_Olivia_bronfman.png"
+      },
+      "68894c4890f994b93a68c1b0": {
+        "id": "6a1610bebdf296985fd95603-68894c4890f994b93a68c1b0",
+        "gridKey": "68894c4890f994b93a68c1b0",
+        "name": "XITE Christian Hits",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/02bfaae2-00be-4820-bc4f-5bbdb6efd484/xitechristianhits_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "68800f0c4033a6a442ad923d": {
+        "id": "6a1610bebdf296985fd95603-68800f0c4033a6a442ad923d",
+        "gridKey": "68800f0c4033a6a442ad923d",
+        "name": "XITE Reggae Vibes",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c7506335-967f-46a9-917a-2a35475cd96c/xitereggaevibes_logo_light_-_Arlette_FiranRDX.png"
+      },
+      "5fc705daa2236e002d69f108": {
+        "id": "6a1610bebdf296985fd95603-5fc705daa2236e002d69f108",
+        "gridKey": "5fc705daa2236e002d69f108",
+        "name": "Stingray Karaoke",
+        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/fa59a795c6c71d529187195b38114659.png"
+      },
+      "6329474265c8569187176338": {
+        "id": "6a1610bebdf296985fd95603-6329474265c8569187176338",
+        "gridKey": "6329474265c8569187176338",
+        "name": "TRACE Brazuca",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/db23a2fc-104e-4ef8-8356-6a4d87ed1a46/trace_brazuca_dark_-_Nathan_BECKER__1_.png"
+      },
+      "62efba6588a16bb7d6b6fb58": {
+        "id": "6a1610bebdf296985fd95603-62efba6588a16bb7d6b6fb58",
+        "gridKey": "62efba6588a16bb7d6b6fb58",
+        "name": "Éxitos del Momento",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/db81c10a-93cb-4966-ae48-5e3f0f741110/Exitos_Del_momento.png"
+      },
+      "62ee72cc271f393d2d9f7098": {
+        "id": "6a1610bebdf296985fd95603-62ee72cc271f393d2d9f7098",
+        "gridKey": "62ee72cc271f393d2d9f7098",
+        "name": "Y2K",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ca8ce15a-6f58-4602-9d8c-d66bb894d7a2/Y2K.png"
+      },
+      "65a1d3996475bf522f9256e3": {
+        "id": "6a1610bebdf296985fd95603-65a1d3996475bf522f9256e3",
+        "gridKey": "65a1d3996475bf522f9256e3",
+        "name": "VR+",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/cd4c6347-92c4-4381-9d09-b8d38d9729de/1500x1000_-_white_logo_VR__Juan_M_Velasquez.png"
+      }
+    }
+  }
+}

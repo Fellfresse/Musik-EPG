@@ -1,0 +1,74 @@
+Anbieter: 9 | Gesamt: 43
+Erstellt am: 26.12.2026 um 19:58:03 CET
+=======================================================
+
+[Music Box] (4 Sender)
+----------------------------------------
+  Music Box Classic (MusicBoxClassic)
+  Music Box Dance (MusicBoxDance)
+  Music Box Hits (MusicBoxHits)
+  Music Box Sexy (MusicBoxSexy)
+
+[Vantage TV] (6 Sender)
+----------------------------------------
+  Vantage Base (vbase)
+  Vantage Christmas (vxmas)
+  Vantage Classic (vclassic)
+  Vantage Dance (vdance)
+  Vantage Music (vmusic)
+  Vantage Rock (vrock)
+
+[Rakuten TV DE] (7 Sender)
+----------------------------------------
+  Deluxe Deutschpop (deluxe-deutschpop)
+  That's 80s (that-s-80s)
+  That's 90s00s (that-s-90s00s)
+  that's Christmas (that-s-70s)
+  That's ROCK (that-s-rock)
+  Vevo Pop (vevo-pop-de)
+  Vevo Schlager Pop (vevo-schlager-pop-de)
+
+[Rakuten TV NL] (4 Sender)
+----------------------------------------
+  TMF (tmf-nl)
+  Your 60's (your-60-s-nl)
+  Your 70's (your-70-s-nl)
+  Your 80's (your-80-s-nl)
+
+[Open FR EPG] (1 Sender)
+----------------------------------------
+  Stingray i-Concerts.fr (Stingray iConcerts)
+
+[Zattoo AT EPG] (1 Sender)
+----------------------------------------
+  Kronehit TV HD (Kronehit TV)
+
+[Zattoo CH EPG] (3 Sender)
+----------------------------------------
+  DELUXE MUSIC (DELUXE MUSIC)
+  DLX Dance by Kontor HD (DLX Dance)
+  DLX Rap HD (DLX Rap)
+
+[IPTVX One EPG] (2 Sender)
+----------------------------------------
+  Deejay TV [IT] (deejay-tv)
+  Retro Music [CZ] (retro-music-tv)
+
+[Dummy Musik] (15 Sender)
+----------------------------------------
+  Ballermann TV (Ballermann TV)
+  CMC-California Music Channel (CMC-California Music Channel)
+  CMC-Country Music Channel (CMC-Country Music Channel)
+  Dance TV (Dance TV)
+  First Music Channel (First Music Channel)
+  Impact TV Dance (Impact TV Dance)
+  Miami TV Music (MiamiTV Music)
+  MiamiTV DJ (MiamiTV DJ)
+  Radio M2O TV (Radio M2O TV)
+  RadioU (RadioU TV)
+  Totalmusic (Totalmusic)
+  Totalmusic 2000s (Totalmusic 2000s)
+  Totalmusic 80s (Totalmusic 80s)
+  TV Rock Brasilien (TV Rock Brasilien)
+  V2BEAT (V2BEAT)
+
