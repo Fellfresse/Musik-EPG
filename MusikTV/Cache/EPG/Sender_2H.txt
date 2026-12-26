@@ -1,0 +1,24 @@
+Anbieter: 4 | Gesamt: 8 Sender
+Erstellt am: 26.12.2026 um 20:36:48 CET
+=======================================================
+
+[Pluto TV BR] (2 Sender)
+----------------------------------------
+  MTV Classic (mtv-classic-br)
+  MTV Rocks (mtv-rocks-br)
+
+[Pluto TV CA] (3 Sender)
+----------------------------------------
+  MTV Biggest Pop (mtv-biggest-pop-ca)
+  MTV Classic (mtv-classic-ca)
+  MTV Spankin’ New (mtv-spankin’new-ca)
+
+[Pluto TV GB] (1 Sender)
+----------------------------------------
+  That's 60s (that-s-60s)
+
+[Pluto TV US] (2 Sender)
+----------------------------------------
+  MTV Flow Latino (mtv-flow-latino-us)
+  Yo! MTV (mtv-yo!-us)
+
