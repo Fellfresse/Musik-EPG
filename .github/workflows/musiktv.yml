@@ -1,0 +1,53 @@
+name: Musik TV
+
+on:
+  repository_dispatch:
+    types:
+      - musiktv
+  push:
+    paths:
+      - 'MusikTV/musiktv.py'
+      - 'MusikTV/Cache/EPG/**'
+      - '.github/workflows/musiktv.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  musiktv-epg:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get current date
+        id: date
+        run: echo "RUN_DATE=$(TZ='Europe/Berlin' date +'%d-%m-%Y  %H:%M MEZ')" >> $GITHUB_ENV
+
+      - name: Repository auschecken
+        uses: actions/checkout@v7
+
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: MusikTV EPG & Senderliste generieren
+        id: musiktv
+        working-directory: .
+        run: |
+          python MusikTV/musiktv.py
+
+      - name: Änderungen in Git committen und pushen
+        if: success()
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          mkdir -p "MusikTV"
+          git add "MusikTV/epg-musiktv.xml.gz" "MusikTV/Senderliste.txt"
+          if ! git diff --staged --quiet; then
+            git commit -m "Update MusikTV EPG: $RUN_DATE"
+            git pull --rebase
+            git push
+          else
+            echo "Keine Änderungen vorhanden."
+          fi
