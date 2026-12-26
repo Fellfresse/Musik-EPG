@@ -10,7 +10,6 @@
     {"gridKey": "63226c03e67cf9cd9011fcdf", "name": "TRACE Latina", "regions": ["DE", "UK", "CA", "US"]},
     {"gridKey": "66be8cd4871131188099527e", "name": "TRACE UK", "regions": ["DE", "UK", "CA"]},
     {"gridKey": "6322658be67cf9cd9011fcda", "name": "TRACE Urban", "regions": ["DE", "UK", "CA", "US"]},
-#    {"gridKey": "6aaa1f33083227098739435d", "name": "VEEPS Concert Pass", "regions": ["DE", "UK", "CA", "US"]},
     {"gridKey": "688005bc015fe7e375a1a0aa", "name": "XITE 60s & 70s Groove", "regions": ["CA", "US"]},
     {"gridKey": "688006e7015fe7e375a1a0ac", "name": "XITE 80s Flashback", "regions": ["CA", "US"]},
     {"gridKey": "6889430a3b7708975e7c07e3", "name": "XITE 90s Throwback", "regions": ["CA", "US"]},
