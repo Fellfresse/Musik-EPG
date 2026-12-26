@@ -45,7 +45,7 @@ jobs:
           mkdir -p "MusikTV/Cache/EPG"
           git add "MusikTV/Cache/EPG/"
           if ! git diff --staged --quiet; then
-            git commit -m "Update 2H: $RUN_DATE"
+            git commit -m "Update: $RUN_DATE"
             git pull --rebase
             git push
           else
