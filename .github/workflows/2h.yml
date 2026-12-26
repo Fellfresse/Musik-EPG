@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 jobs:
-  musiktv-2h-epg:
+  kombi-2h-epg:
     runs-on: ubuntu-latest
 
     steps:
