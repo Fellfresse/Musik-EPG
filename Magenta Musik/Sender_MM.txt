@@ -1,8 +1,17 @@
-Anbieter: 1 | Gesamt: 2 Sender
-Erstellt am: 26.12.2026 um 14:00:14 CET
+Anbieter: 2 | Gesamt: 8 Sender
+Erstellt am: 26.12.2026 um 14:09:03 CET
 =======================================================
 
 [Free DE EPG] (2 Sender)
 ----------------------------------------
   Magenta Musik 1 (Magenta Musik 1)
   Magenta Musik 2 (Magenta Musik 2)
+
+[Dummy] (6 Sender)
+----------------------------------------
+  W:O:A History (WOA)
+  W:O:A Holy Night 2025 (WOA HN 2025)
+  Wacken Open Air 2026 (WOA 2026)
+  Rock am Ring 2026 (RAR 2026)
+  Hurricane 2026 (Huri 2026)
+  Lollapalooza Berlin 2026 (Lolla 2026)
