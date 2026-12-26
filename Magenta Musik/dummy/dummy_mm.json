@@ -1,1 +1,70 @@
-
+{
+  "_comment": [
+    "################################################################################",
+    "# Dummy-Konfiguration)",
+    "#",
+    "# Aufbau pro Sender in der Liste:",
+    "#   'id'       : (Pflicht) Eindeutige XMLTV-Sender-ID (muss zur Senderliste/M3U passen)",
+    "#   'name'     : (Pflicht) Anzeigename des Senders im EPG",
+    "#   'logo'     : (Optional) URL zum Senderlogo (<icon src='...'>)",
+    "#   'title'    : Standard-Sendungstitel (falls kein 'schedule' definiert ist)",
+    "#   'desc'     : Standard-Sendungsbeschreibung",
+    "#   'start'    : (Optional) Eigene Startzeit 'HH:MM' -> automatisches 6h-Raster",
+    "#                (Standard wenn nichts angegeben: '00:00' -> 00:00, 06:00, 12:00, 18:00)",
+    "#   'stop'     : (Optional) Eigene Endzeit 'HH:MM' in Kombination mit 'start'",
+    "#                (erzeugt exakt einen Sendungsblock pro Tag von 'start' bis 'stop';",
+    "#                 falls 'stop' <= 'start', läuft die Sendung bis zum Folgetag)",
+    "#   'starts'   : (Optional) Liste fester Startzeiten, z.B. ['00:00', '06:00', '12:00', '18:00']",
+    "#   'schedule' : (Optional) Liste von Zeitblöcken mit eigenem Titel & Beschreibung:",
+    "#                [{'start': '00:00', 'stop': '06:00', 'title': '...', 'desc': '...'}, ...]",
+    "#                ('stop' ist optional; ohne 'stop' läuft der Block bis zur nächsten Startzeit)",
+    "#",
+    "# Zeitlogik:",
+    "#   Alle Zeiten gelten in der Zeitzone Europe/Berlin.",
+    "################################################################################"
+  ],
+  "channels": [
+    {
+      "id": "WOA",
+      "name": "W:O:A History",
+      "title": "W:O:A History",
+      "desc": "Metal ist mehr als nur Musik – Metal ist eine Lebenseinstellung! Mit schwarzen Kutten, langen Haaren und Rhythmus im Blut prägte das Genre in den 70er-Jahren seinen unverwechselbaren Charakter. Diese Musikrichtung pulsiert mit energiegeladenen Gitarrenriffs und donnernden Schlagzeugbeats, die zum ultimativen Headbangen einladen.",
+      "start": "00:00"
+    },
+    {
+      "id": "WOA HN 2025",
+      "name": "W:O:A Holy Night 2025",
+      "title": "W:O:A Holy Night 2025",
+      "desc": "Was für ein Fest! Die Weltpremiere der W:O:A Holy Night mag vorbei sein, doch ihr könnt die einzigartige Metal-Weihnachtsstimmung erneut erleben. Scrollt einfach nach unten, wählt euer Lieblingsvideo aus und genießt die Show noch einmal in voller Lautstärke!",
+      "start": "00:00"
+    },
+    {
+      "id": "WOA 2026",
+      "name": "Wacken Open Air 2026",
+      "title": "Wacken Open Air 2026",
+      "desc": "Das Wacken Open Air ist mehr als ein Festival - es ist ein Lebensgefühl. Seit 1990 färbt das Metal-Event die beschauliche Gemeinde Wacken in Schleswig-Holstein schwarz und lädt jährlich Tausende Fans zum Headbangen ein. Was mit sechs Bands auf einem Acker begann, ist nun das größte Heavy-Metal-Festival der Welt, das Fans aus dem ganzen Land und darüber hinaus anlockt.",
+      "start": "00:00"
+    },
+    {
+      "id": "RAR 2026",
+      "name": "Rock am Ring 2026",
+      "title": "Rock am Ring 2026",
+      "desc": "Das Rock am Ring ist mehr als ein Festival, es ist pure Energie. Seit 1985 verwandelt das legendäre Kultevent die Eifel rund um den Nürburgring in ein Mekka für Rock- und Metal-Fans. Was einst als einmaliges Ereignis geplant war, ist längst zu einem der traditionsreichsten und größten Rockfestivals Europas herangewachsen. Hier findet ihr eine Auswahl packender Inhalte vom Nürburgring.",
+      "start": "00:00"
+    },
+    {
+      "id": "Huri 2026",
+      "name": "Hurricane 2026",
+      "title": "Hurricane 2026",
+      "desc": "Das Hurricane Festival hat sich als eine der festen Größen in der europäischen Festivalszene etabliert. Seit seiner Gründung im Jahr 1997 zieht es jährlich Zehntausende von Musikfans nach Scheeßel, Niedersachsen. Mit einem vielfältigen Line-up aus Rock, Indie und elektronischer Musik bot das Festival 2026 erneut ein einzigartiges Programm, das die Besucher begeistert hat. Die Mischung aus etablierten Künstlern und aufstrebenden Talenten sorgte für unvergessliche Momente und eine ausgelassene Festivalatmosphäre.",
+      "start": "00:00"
+    },
+    {
+      "id": "Lolla 2026",
+      "name": "Lollapalooza Berlin 2026",
+      "title": "Lollapalooza Berlin 2026",
+      "desc": "Lollapalooza Berlin hat sich seit seiner Premiere 2015 als eines der aufregendsten Festivals in Deutschland etabliert. Im Jahr 2026 verwandelte es die Hauptstadt erneut in einen Hotspot für Musik und Kultur. Das Festival präsentierte ein breites Spektrum an internationalen Künstlern und bot den Besuchern ein einzigartiges Erlebnis mit Kunstinstallationen und nachhaltigen Initiativen. Lollapalooza Berlin bleibt ein Highlight im Veranstaltungskalender und zieht weiterhin ein internationales Publikum an.",
+      "start": "00:00"
+    }
+  ]
+}
