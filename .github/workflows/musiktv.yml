@@ -6,7 +6,7 @@ on:
       - musiktv
   push:
     paths:
-      - 'MusikTV/musiktv.py'
+      - 'musiktv.py'
       - 'MusikTV/Cache/EPG/**'
       - '.github/workflows/musiktv.yml'
   workflow_dispatch:
