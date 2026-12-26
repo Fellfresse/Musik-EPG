@@ -1,5 +1,5 @@
 Anbieter: 4 | Gesamt: 90 Sender
-Erstellt am: 26.12.2026 um 18:27:23 CET
+Erstellt am: 26.12.2026 um 21:19:21 CET
 =======================================================
 
 [Samsung TV Plus] (17 Sender)
@@ -33,7 +33,7 @@ Erstellt am: 26.12.2026 um 18:27:23 CET
   MTV Flow Latino (mtv-flow-latino-us)
   Yo! MTV (mtv-yo!-us)
 
-[Cache: kombi_8H.xml.gz] (43 Sender)
+[Cache: kombi_12H.xml.gz] (43 Sender)
 ----------------------------------------
   Music Box Classic (MusicBoxClassic)
   Music Box Dance (MusicBoxDance)
