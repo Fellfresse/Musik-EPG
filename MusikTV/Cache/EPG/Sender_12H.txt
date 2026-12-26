@@ -1,5 +1,5 @@
-Anbieter: 9 | Gesamt: 43
-Erstellt am: 26.12.2026 um 21:01:38 CET
+Anbieter: 9 | Gesamt: 39
+Erstellt am: 26.12.2026 um 21:04:57 CET
 =======================================================
 
 [Music Box] (4 Sender)
@@ -39,15 +39,11 @@ Erstellt am: 26.12.2026 um 21:01:38 CET
 ----------------------------------------
   Stingray i-Concerts.fr (Stingray iConcerts)
 
-[Zattoo AT EPG] (1 Sender)
+[Zattoo AT EPG] (0 Sender)
 ----------------------------------------
-  Kronehit TV HD (Kronehit TV)
 
-[Zattoo CH EPG] (3 Sender)
+[Zattoo CH EPG] (0 Sender)
 ----------------------------------------
-  DELUXE MUSIC (DELUXE MUSIC)
-  DLX Dance by Kontor HD (DLX Dance)
-  DLX Rap HD (DLX Rap)
 
 [IPTVX One EPG] (2 Sender)
 ----------------------------------------

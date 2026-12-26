@@ -1,6 +1,6 @@
 ====================================================================
 PLEX SENDERLISTE [VR] (Whitelist: whitelist_vr.json)
-Gesamt: 58 Sender | Erstellt am: 26.12.2026 21:01:39 CET
+Gesamt: 58 Sender | Erstellt am: 26.12.2026 21:04:57 CET
 ====================================================================
 
 Alternative (62efbb8652f7d73061eec498 -> Alternative) [DE, UK, CA, US]
