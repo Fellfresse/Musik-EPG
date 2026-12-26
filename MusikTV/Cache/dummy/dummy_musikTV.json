@@ -1,0 +1,127 @@
+################################################################################
+# Dummy-Musiksender Konfiguration (Kombi-EPG)
+#
+# Aufbau pro Sender in der Liste:
+#   "id"       : (Pflicht) Eindeutige XMLTV-Sender-ID (muss zur Senderliste/M3U passen)
+#   "name"     : (Pflicht) Anzeigename des Senders im EPG
+#   "logo"     : (Optional) URL zum Senderlogo (<icon src="...">)
+#   "title"    : Standard-Sendungstitel (falls kein 'schedule' definiert ist)
+#   "desc"     : Standard-Sendungsbeschreibung
+#   "start"    : (Optional) Einzelne Startzeit "HH:MM" -> automatisches 6h-Raster
+#   "starts"   : (Optional) Liste fester Startzeiten, z.B. ["00:00", "06:00", "12:00", "18:00"]
+#   "schedule" : (Optional) Liste von Zeitblöcken mit eigenem Titel & Beschreibung:
+#                [{"start": "00:00", "title": "...", "desc": "..."}, ...]
+#
+# Zeitlogik:
+#   Jede Sendung läuft nahtlos von ihrer Startzeit bis zur nächsten definierten
+#   Startzeit (Zeitzone Europe/Berlin).
+################################################################################
+[
+  {
+    "id": "V2BEAT",
+    "name": "V2BEAT",
+    "title": "Pop & Dance Video-Hits",
+    "desc": "V2BEAT Music TV ist ein unabhängiger Pop- und Tanz-Videokanal weltweit",
+    "schedule": [
+      {
+        "start": "00:00",
+        "title": "Night Beats & Dance",
+        "desc": "Nonstop Dance- und Club-Videos durch die Nacht"
+      },
+      {
+        "start": "08:00",
+        "title": "Morning Pop Hits",
+        "desc": "Aktuelle Pop- und Chart-Hits zum Start in den Tag"
+      },
+      {
+        "start": "16:00",
+        "title": "Pop & Dance Video-Hits",
+        "desc": "V2BEAT Music TV ist ein unabhängiger Pop- und Tanz-Videokanal weltweit"
+      }
+    ]
+  },
+  {
+    "id": "Ballermann TV",
+    "name": "Ballermann TV",
+    "title": "Party Hits",
+    "desc": "Die Sendung zeigt eine Auswahl an Partyliedern für die richtige Ballermann-Stimmung."
+  },
+  {
+    "id": "TV Rock Brasilien",
+    "name": "TV Rock Brasilien",
+    "title": "Rock und Real Metal",
+    "desc": "TV Rock Brazil Live-Highlights Heavy Guitars und Rock- und Metal-Künstler in ihrer musikalischen Auswahl."
+  },
+  {
+    "id": "RadioU TV",
+    "name": "RadioU",
+    "title": "Alternative Musik",
+    "desc": "RadioU Live TV kombiniert alternative Rock-, Metal- und Hip-Hop-Musikvideos mit Interviews und Studiobeiträgen."
+  },
+  {
+    "id": "Radio M2O TV",
+    "name": "Radio M2O TV",
+    "title": "Musikalisches Web-TV von Elemedia",
+    "desc": "Videoclips, Club- und DJ-Sets sowie Live-Inhalte rund um Dance, Electronic und House im Livestream."
+  },
+  {
+    "id": "MiamiTV Music",
+    "name": "Miami TV Music",
+    "title": "Musikprogramm",
+    "desc": "Miami TV Music ist ein Unterhaltungskanal im Miami TV FAST-Netzwerk, der eine Vielzahl von Musikgenres 24/7 bietet, darunter Pop, Rock, Latin-Hits, elektronische Mixe und Live-Auftritte für nonstop musikalische Unterhaltung."
+  },
+  {
+    "id": "MiamiTV DJ",
+    "name": "MiamiTV DJ",
+    "title": "Musikprogramm",
+    "desc": "Miami TV DJ ist ein 24/7 Musikkanal des Miami TV-Netzwerks, der kontinuierliche elektronische Tanzmusikmixe von DJs weltweit anbietet und sich auf Nonstop-EDM-, House- und Club-Beats konzentriert."
+  },
+  {
+    "id": "CMC-California Music Channel",
+    "name": "CMC-California Music Channel",
+    "title": "Amerikas #1 lokale Musikvideostation",
+    "desc": "California Music Channel (CMC) ist ein US-amerikanischer Fernsehsender für Musikvideos mit Sitz in der San Francisco Bay Area. Er zählt zu den weltweit am längsten bestehenden lokalen Fernsehsendern für Musikvideos."
+  },
+  {
+    "id": "CMC-Country Music Channel",
+    "name": "CMC-Country Music Channel",
+    "title": "Country-Hits und Klassiker",
+    "desc": "CMC-USA ist ein von der CMC Broadcasting Company betriebener Country-Musik-Sender, der Country-Hits und -Klassiker im Video-Jukebox-Format ausstrahlt."
+  },
+  {
+    "id": "Dance TV",
+    "name": "Dance TV",
+    "title": "House, Electro, Trap oder Melodic Techno",
+    "desc": "DanceTV ist Europas führende kostenlose 24/7 elektronische Dance-Musik-Streaming-Plattform. DanceTV wurde 2009 in den Niederlanden gegründet und überträgt Live-DJ-Sets, Festival-Streams und kuratierte Musikvideos an Millionen von Zuschauern weltweit über Webbrowser."
+  },
+  {
+    "id": "First Music Channel",
+    "name": "First Music Channel",
+    "title": "Videoclips",
+    "desc": "Non-Stop-Musikvideostream mit Schwerpunkt auf populärer Unterhaltungsmusik"
+  },
+  {
+    "id": "Totalmusic",
+    "name": "Totalmusic",
+    "title": "Videoclips",
+    "desc": "24/7 Musikkanal mit Videoclips aller Genres, die klassische und aktuelle Hits kombinieren, ideal als musikalisches Hauptsignal am Raster. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist."
+  },
+  {
+    "id": "Totalmusic 2000s",
+    "name": "Totalmusic 2000s",
+    "title": "Videoclips",
+    "desc": "Musikalisches Signal, das den großen Hits und unterbewerteten Juwelen des neuen Jahrtausendsjahrzehnt gewidmet ist, mit kontinuierlicher Programmierung von ikonischen Videoclips des Jahrzehnts. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist."
+  },
+  {
+    "id": "Totalmusic 80s",
+    "name": "Totalmusic 80s",
+    "title": "Videoclips",
+    "desc": "Der thematische Kanal konzentrierte sich ausschließlich auf Erfolge und unterbewertete Juwelen des goldenen Jahrzehnts, die sich an nostalgischen und hohen Engagement-Zielgruppen orientieren. Höher oben, auf dieser Seite, ist die heutige Programmierung auf Ihrer lokalen Zeit und was jetzt auf Sendung ist."
+  },
+  {
+    "id": "Impact TV Dance",
+    "name": "Impact TV Dance",
+    "title": "Dance-, House- und elektronische Musik",
+    "desc": "Impact Dance liefert dir die angesagtesten Beats und elektronische Musik – nonstop, rund um die Uhr, in HD-Qualität und direkt in deiner Box"
+  }
+]
