@@ -1,0 +1,82 @@
+name: MusikTV & Magenta Musik EPG
+
+on:
+  repository_dispatch:
+    types:
+      - 12h
+      - mm
+  push:
+    paths:
+      - 'MusikTV/Cache/kombi_epg.py'
+      - 'MusikTV/Cache/plex_epg.py'
+      - 'MusikTV/Cache/dummy/**'
+      - 'MusikTV/Cache/plex/whitelist_*.json'
+      - 'mm_epg.py'
+      - '.github/workflows/musiktv_mm_epg.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  epg-update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get current date
+        id: date
+        run: echo "RUN_DATE=$(TZ='Europe/Berlin' date +'%d-%m-%Y  %H:%M MEZ')" >> $GITHUB_ENV
+
+      - name: Repository auschecken
+        uses: actions/checkout@v7
+
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Abhängigkeiten installieren
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests pytz
+
+      - name: Kombi 12H EPG & Senderliste generieren
+        id: kombi
+        continue-on-error: true
+        working-directory: MusikTV/Cache
+        run: |
+          python 12H.py
+
+      - name: Plex EPG & Senderlisten generieren
+        id: plex
+        continue-on-error: true
+        working-directory: MusikTV/Cache
+        run: |
+          python plex.py
+
+      - name: Magenta Musik EPG & Senderliste generieren
+        id: mm
+        continue-on-error: true
+        run: |
+          python mm_epg.py
+
+      - name: Änderungen in Git committen und pushen
+        if: always()
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          mkdir -p "MusikTV/Cache/EPG" "MusikTV/Cache/plex" "Magenta Musik"
+          git add "MusikTV/Cache/EPG/" "MusikTV/Cache/plex/" "Magenta Musik/epg-magenta_musik.xml.gz" "Magenta Musik/Sender_MM.txt"
+          if ! git diff --staged --quiet; then
+            git commit -m "Update: $RUN_DATE"
+            git pull --rebase
+            git push
+          else
+            echo "Keine Änderungen vorhanden."
+          fi
+
+      - name: Workflow-Status prüfen
+        if: steps.kombi.outcome == 'failure' || steps.plex.outcome == 'failure' || steps.mm.outcome == 'failure'
+        run: |
+          echo "Mindestens ein EPG-Skript ist fehlgeschlagen (Kombi: ${{ steps.kombi.outcome }}, Plex: ${{ steps.plex.outcome }}, Magenta Musik: ${{ steps.mm.outcome }})."
+          exit 1
