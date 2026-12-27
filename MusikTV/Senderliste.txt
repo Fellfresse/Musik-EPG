@@ -1,26 +1,6 @@
-Anbieter: 4 | Gesamt: 90 Sender
-Erstellt am: 27.12.2026 um 18:10:18 CET
+Anbieter: 3 | Gesamt: 73 Sender
+Erstellt am: 27.12.2026 um 19:10:15 CET
 =======================================================
-
-[Samsung TV Plus] (17 Sender)
-----------------------------------------
-  Cool Summer Channel (Cool Summer Channel)
-  Vevo Latino [ES] (Vevo Latino [ES])
-  Vevo Retro [ES] (Vevo Retro [ES])
-  Vevo Pop [ES] (Vevo Pop [ES])
-  Vevo Pop [FR] (Vevo Pop [FR])
-  Vevo Hip Hop-R-B [FR] (Vevo Hip Hop-R-B [FR])
-  Vevo Rétro [FR] (Vevo Rétro [FR])
-  Vevo Pop [UK] (Vevo Pop [UK])
-  Vevo 70s-80s [UK] (Vevo 70s-80s [UK])
-  Vevo 90s-00s [UK] (Vevo 90s-00s [UK])
-  Vevo Hip Hop-R-B [UK] (Vevo Hip Hop-R-B [UK])
-  Def Jam (Def Jam)
-  Vevo Pop [IT] (Vevo Pop [IT])
-  Vevo 70s-80s [IT] (Vevo 70s-80s [IT])
-  Vevo 90s-00s [IT] (Vevo 90s-00s [IT])
-  70-80.it (70-80.it)
-  Rock TV [IT] (Rock TV [IT])
 
 [Cache: kombi_2H.xml.gz] (8 Sender)
 ----------------------------------------
