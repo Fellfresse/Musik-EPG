@@ -44,7 +44,7 @@ jobs:
           mkdir -p "MusikTV"
           git add "MusikTV/epg-musiktv.xml.gz" "MusikTV/Senderliste.txt"
           if ! git diff --staged --quiet; then
-            git commit -m "Update MusikTV EPG: $RUN_DATE"
+            git commit -m "Update: $RUN_DATE"
             git pull --rebase
             git push
           else
