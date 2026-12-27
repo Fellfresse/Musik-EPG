@@ -21,31 +21,19 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-# ---------------------------------------------------------------------------
-# Konfiguration
-# ---------------------------------------------------------------------------
-
 SCRIPT_DIR          = os.path.dirname(os.path.abspath(__file__))
 EPG_OUTPUT_DIR      = os.path.join(SCRIPT_DIR, "EPG")
 PLEX_DATA_DIR       = os.path.join(SCRIPT_DIR, "plex")
 CHANNELS_CACHE_FILE = os.path.join(PLEX_DATA_DIR, "channels_music.json")
 SENDERLISTE_FILE    = os.path.join(EPG_OUTPUT_DIR, "Sender_Plex_json.txt")
 
-# Je Profil eine eigene Whitelist -> automatisch abgeleitete translation_<whitelist>.json
-EPG_PROFILES = [
-    {
-        "name":       "Music",
-        "whitelist":  os.path.join(PLEX_DATA_DIR, "whitelist_musik.json"),
-        "output":     "plex_music.xml.gz",
-        "senderlist": os.path.join(EPG_OUTPUT_DIR, "Sender_Plex_Music.txt"),
-    },
-    {
-        "name":       "VR",
-        "whitelist":  os.path.join(PLEX_DATA_DIR, "whitelist_vr.json"),
-        "output":     "plex_vr.xml.gz",
-        "senderlist": os.path.join(EPG_OUTPUT_DIR, "Sender_Plex_VR.txt"),
-    },
-]
+PROFILE = {
+    "name":        "Music",
+    "whitelist":   os.path.join(PLEX_DATA_DIR, "whitelist_musik.json"),
+    "translation": os.path.join(PLEX_DATA_DIR, "translation_musik.json"),
+    "output":      "plex_music.xml.gz",
+    "senderlist":  os.path.join(EPG_OUTPUT_DIR, "Sender_Plex_Music.txt"),
+}
 
 CACHE_MAX_AGE_HOURS = 23.5
 CHANGELOG_DAYS      = 5
@@ -55,47 +43,38 @@ REQUEST_TIMEOUT     = 45
 LOCAL_TZ            = ZoneInfo("Europe/Berlin")
 TARGET_GENRE        = "music"
 
-GEO_IPS = {
-    "de": "217.0.117.58",
-    "uk": "185.199.220.58",
-    "ca": "192.206.151.131",
-    "us": "185.236.200.172",
-}
+GEO_IPS = {"de": "217.0.117.58", "uk": "185.199.220.58", "ca": "192.206.151.131", "us": "185.236.200.172"}
 
 BASE_HEADERS = {
-    "Accept":             "application/json, text/plain, */*",
-    "Accept-Language":    "de-DE,de;q=0.9,en;q=0.8",
-    "Connection":         "keep-alive",
-    "Origin":             "https://app.plex.tv",
-    "Referer":            "https://app.plex.tv/",
-    "Sec-Fetch-Dest":     "empty",
-    "Sec-Fetch-Mode":     "cors",
-    "Sec-Fetch-Site":     "same-site",
-    "User-Agent":         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "sec-ch-ua":          '"Not A(Brand";v="8", "Chromium";v="132", "Google Chrome";v="132"',
-    "sec-ch-ua-mobile":   "?0",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.8",
+    "Connection": "keep-alive",
+    "Origin": "https://app.plex.tv",
+    "Referer": "https://app.plex.tv/",
+    "Sec-Fetch-Dest": "empty",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Site": "same-site",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "sec-ch-ua": '"Not A(Brand";v="8", "Chromium";v="132", "Google Chrome";v="132"',
+    "sec-ch-ua-mobile": "?0",
     "sec-ch-ua-platform": '"Windows"',
 }
 
 BASE_PARAMS = {
-    "X-Plex-Product":                  "Plex Web",
-    "X-Plex-Version":                  "4.145.1",
-    "X-Plex-Platform":                 "Chrome",
-    "X-Plex-Platform-Version":         "132.0",
-    "X-Plex-Features":                 "external-media,indirect-media,hub-style-list",
-    "X-Plex-Model":                    "standalone",
-    "X-Plex-Device":                   "Windows",
+    "X-Plex-Product": "Plex Web",
+    "X-Plex-Version": "4.145.1",
+    "X-Plex-Platform": "Chrome",
+    "X-Plex-Platform-Version": "132.0",
+    "X-Plex-Features": "external-media,indirect-media,hub-style-list",
+    "X-Plex-Model": "standalone",
+    "X-Plex-Device": "Windows",
     "X-Plex-Device-Screen-Resolution": "1920x1080",
-    "X-Plex-Provider-Version":         "7.2",
-    "X-Plex-Text-Format":              "plain",
-    "X-Plex-Language":                 "de",
+    "X-Plex-Provider-Version": "7.2",
+    "X-Plex-Text-Format": "plain",
+    "X-Plex-Language": "de",
 }
 
 _thread_local = threading.local()
-
-# ---------------------------------------------------------------------------
-# Logging
-# ---------------------------------------------------------------------------
 
 class _BerlinFormatter(logging.Formatter):
     def formatTime(self, record: logging.LogRecord, datefmt: str | None = None) -> str:
@@ -103,12 +82,10 @@ class _BerlinFormatter(logging.Formatter):
         return dt.strftime(datefmt) if datefmt else dt.isoformat()
 
 _fmt = _BerlinFormatter("%(asctime)s [%(levelname)s] %(message)s", datefmt="%Y-%m-%d %H:%M:%S")
-_out = logging.StreamHandler(sys.stdout)
+_out, _err = logging.StreamHandler(sys.stdout), logging.StreamHandler(sys.stderr)
 _out.setLevel(logging.INFO)
 _out.addFilter(lambda r: r.levelno < logging.WARNING)
 _out.setFormatter(_fmt)
-
-_err = logging.StreamHandler(sys.stderr)
 _err.setLevel(logging.WARNING)
 _err.setFormatter(_fmt)
 
@@ -116,10 +93,6 @@ logger = logging.getLogger("plex-gen")
 logger.setLevel(logging.INFO)
 logger.addHandler(_out)
 logger.addHandler(_err)
-
-# ---------------------------------------------------------------------------
-# Hilfsfunktionen & HTTP-Session
-# ---------------------------------------------------------------------------
 
 def _make_session(retries: int = 3, backoff: float = 1.5) -> requests.Session:
     s = requests.Session()
@@ -140,6 +113,11 @@ def _get_thread_session() -> requests.Session:
 def _sanitize(text: str) -> str:
     return re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", str(text) if text is not None else "")
 
+def _write_lines(filepath: str, lines: list[str]):
+    os.makedirs(os.path.dirname(os.path.abspath(filepath)), exist_ok=True)
+    with open(filepath, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+
 def cleanup_output_dir():
     os.makedirs(EPG_OUTPUT_DIR, exist_ok=True)
     for name in os.listdir(EPG_OUTPUT_DIR):
@@ -158,40 +136,11 @@ def write_epg_file(filename: str, content: str):
         fh.write(content)
     logger.info("Gespeichert: %s (%d Bytes komprimiert)", filepath, os.path.getsize(filepath))
 
-def _translation_path_for_whitelist(wl_path: str, explicit_path: str | None = None) -> str:
-    """Leitet den Translation-Dateipfad direkt aus der Whitelist ab (whitelist_xyz.json -> translation_xyz.json)."""
-    if explicit_path:
-        return explicit_path
-    wl_dir = os.path.dirname(os.path.abspath(wl_path))
-    wl_base = os.path.basename(wl_path)
-    if wl_base.startswith("whitelist_"):
-        return os.path.join(wl_dir, "translation_" + wl_base[len("whitelist_"):])
-    stem, ext = os.path.splitext(wl_base)
-    return os.path.join(wl_dir, f"translation_{stem}{ext or '.json'}")
-
-# ---------------------------------------------------------------------------
-# JSON-Helfer (Whitelists & Translations)
-# ---------------------------------------------------------------------------
-
 _JSON_TOKEN_RE = re.compile(r'("(?:\\.|[^"\\])*")|(?://[^\r\n]*|#[^\r\n]*)')
 
 def _parse_lenient_json(raw_text: str):
     no_comments = _JSON_TOKEN_RE.sub(lambda m: m.group(1) or "", raw_text)
-    no_trailing = re.sub(r",(\s*[\]}])", r"\1", no_comments)
-    return json.loads(no_trailing)
-
-def _write_oneline_json(filepath: str, header_fields: dict, list_key: str, entries: list[dict]):
-    lines = ["{"]
-    for k, v in header_fields.items():
-        lines.append(f"  {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)},")
-    lines.append(f'  "{list_key}": [')
-    for idx, entry in enumerate(entries):
-        comma = "," if idx < len(entries) - 1 else ""
-        lines.append(f"    {json.dumps(entry, ensure_ascii=False, separators=(', ', ': '))}{comma}")
-    lines.extend(["  ]", "}", ""])
-    os.makedirs(os.path.dirname(os.path.abspath(filepath)), exist_ok=True)
-    with open(filepath, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines))
+    return json.loads(re.sub(r",(\s*[\]}])", r"\1", no_comments))
 
 def _aggregate_channels(channels_by_region: dict) -> dict[str, dict]:
     region_order = list(GEO_IPS.keys())
@@ -210,20 +159,24 @@ def _aggregate_channels(channels_by_region: dict) -> dict[str, dict]:
         info["regions"].sort(key=lambda r: region_order.index(r.lower()) if r.lower() in region_order else 99)
     return agg
 
-def create_whitelist_from_cache(wl_path: str, channels_by_region: dict | None = None, overwrite: bool = False, profile_name: str = "") -> bool:
+def create_whitelist_from_cache(wl_path: str, channels_by_region: dict | None = None, overwrite: bool = False) -> bool:
     if os.path.exists(wl_path) and not overwrite:
         return False
     source = channels_by_region or load_channels_cache()
     if not source:
         return False
     entries = sorted(_aggregate_channels(source).values(), key=lambda x: x["name"].lower())
-    label = f" ({profile_name})" if profile_name else ""
-    _write_oneline_json(
-        wl_path,
-        {"enabled": True, "exact_match": True, "info": f"Whitelist{label}: Sender mit # oder // auskommentieren."},
-        "channels",
-        entries,
-    )
+    lines = [
+        "{",
+        '  "enabled": true,',
+        '  "exact_match": true,',
+        f'  "info": "Whitelist ({PROFILE["name"]}): Sender mit # oder // auskommentieren.",',
+        '  "channels": [',
+        *(f"    {json.dumps(e, ensure_ascii=False, separators=(', ', ': '))}{',' if i < len(entries) - 1 else ''}" for i, e in enumerate(entries)),
+        "  ]",
+        "}",
+    ]
+    _write_lines(wl_path, lines)
     logger.info("Whitelist erstellt (%s) – %d Sender.", os.path.basename(wl_path), len(entries))
     return True
 
@@ -240,73 +193,50 @@ def load_whitelist(filepath: str) -> tuple[bool, set[str], list[str], bool]:
     if isinstance(data, list):
         entries = [str(x).strip() for x in data if str(x).strip()]
         return True, set(entries), entries, False
+    if not isinstance(data, dict):
+        logger.error("Ungültiges Format in Whitelist %s", filepath)
+        sys.exit(1)
 
-    if isinstance(data, dict):
-        enabled = bool(data.get("enabled", True))
-        exact = bool(data.get("exact_match", True))
-        keys = {str(k).strip() for k in data.get("gridKeys", []) if str(k).strip()}
-        names = [str(n).strip() for n in data.get("names", []) if str(n).strip()]
-        for entry in data.get("channels", []):
-            if isinstance(entry, dict):
-                gk, nm = str(entry.get("gridKey", "")).strip(), str(entry.get("name", "")).strip()
-                if gk:
-                    keys.add(gk)
-                elif nm:
-                    names.append(nm)
-            elif isinstance(entry, str) and entry.strip():
-                keys.add(entry.strip())
-                names.append(entry.strip())
-        logger.info("Whitelist %s: aktiv=%s, %d Keys, %d Namen", os.path.basename(filepath), enabled, len(keys), len(names))
-        return enabled, keys, names, exact
-
-    logger.error("Ungültiges Format in Whitelist %s", filepath)
-    sys.exit(1)
+    enabled, exact = bool(data.get("enabled", True)), bool(data.get("exact_match", True))
+    keys = {str(k).strip() for k in data.get("gridKeys", []) if str(k).strip()}
+    names = [str(n).strip() for n in data.get("names", []) if str(n).strip()]
+    for entry in data.get("channels", []):
+        if isinstance(entry, dict):
+            gk, nm = str(entry.get("gridKey", "")).strip(), str(entry.get("name", "")).strip()
+            if gk:
+                keys.add(gk)
+            elif nm:
+                names.append(nm)
+        elif isinstance(entry, str) and entry.strip():
+            keys.add(entry.strip())
+            names.append(entry.strip())
+    logger.info("Whitelist %s: aktiv=%s, %d Keys, %d Namen", os.path.basename(filepath), enabled, len(keys), len(names))
+    return enabled, keys, names, exact
 
 def _is_channel_whitelisted(ch: dict, grid_key: str, allowed_keys: set[str], allowed_names: list[str], exact_match: bool) -> bool:
     if grid_key in allowed_keys:
         return True
     ch_name = str(ch.get("name", "")).strip().lower()
-    if not ch_name:
-        return False
-    return any((ch_name == n.lower() if exact_match else n.lower() in ch_name) for n in allowed_names)
+    return bool(ch_name) and any((ch_name == n.lower() if exact_match else n.lower() in ch_name) for n in allowed_names)
 
-def _write_translation_file(trans_path: str, items: list[tuple[str, str]], profile_name: str = ""):
-    label = f" ({profile_name})" if profile_name else ""
+def _write_translation_file(trans_path: str, items: list[tuple[str, str]]):
     lines = [
         "{",
-        f'  // EPG-ID Translation{label}: "gridKey": "Ziel-ID" (Name ist vorbelegt und kann beliebig angepasst werden; leer = Original-gridKey)',
+        f'  // EPG-ID Translation ({PROFILE["name"]}): "gridKey": "Ziel-ID" (Name vorbelegt; leer = Original-gridKey)',
+        *(f'  {json.dumps(gk)}: {json.dumps(val, ensure_ascii=False)}{"," if i < len(items) - 1 else ""}' for i, (gk, val) in enumerate(items)),
+        "}",
     ]
-    for idx, (gk, target_val) in enumerate(items):
-        comma = "," if idx < len(items) - 1 else ""
-        lines.append(f'  {json.dumps(gk)}: {json.dumps(target_val, ensure_ascii=False)}{comma}')
-    lines.extend(["}", ""])
+    _write_lines(trans_path, lines)
 
-    os.makedirs(os.path.dirname(os.path.abspath(trans_path)), exist_ok=True)
-    with open(trans_path, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines))
-
-def sync_translation_file(trans_path: str, entries: list[tuple[dict, str, str, str]], overwrite: bool = False, profile_name: str = "") -> bool:
-    """
-    Erstellt die Translation-Datei neu oder synchronisiert sie mit der Whitelist:
-    - Neue Whitelist-Sender werden mit ihrem Sendernamen ergänzt.
-    - Bestehende Einträge (inkl. angepasster Ziel-IDs oder leerer "") bleiben erhalten.
-    - Aus der Whitelist entfernte/auskommentierte Sender werden automatisch entfernt.
-    """
-    if not trans_path:
-        return False
-
-    seen: dict[str, str] = {}
-    for ch, _, _, _ in entries:
-        gk = str(ch.get("gridKey") or ch.get("id")).strip()
-        if gk and gk not in seen:
-            seen[gk] = str(ch.get("name", gk)).strip()
-
+def sync_translation_file(trans_path: str, entries: list[tuple[dict, str, str, str]], overwrite: bool = False):
+    seen = {str(ch.get("gridKey") or ch.get("id")).strip(): str(ch.get("name") or ch.get("gridKey") or ch.get("id")).strip() for ch, _, _, _ in entries}
+    seen.pop("", None)
     sorted_items = sorted(seen.items(), key=lambda x: x[1].casefold())
 
     if overwrite or not os.path.exists(trans_path):
-        _write_translation_file(trans_path, sorted_items, profile_name=profile_name)
-        logger.info("[%s] Translation-Datei erstellt (%s) – %d Sender.", profile_name, os.path.basename(trans_path), len(sorted_items))
-        return True
+        _write_translation_file(trans_path, sorted_items)
+        logger.info("Translation-Datei erstellt (%s) – %d Sender.", os.path.basename(trans_path), len(sorted_items))
+        return
 
     try:
         with open(trans_path, encoding="utf-8") as fh:
@@ -316,29 +246,20 @@ def sync_translation_file(trans_path: str, entries: list[tuple[dict, str, str, s
         sys.exit(1)
 
     if not isinstance(existing_raw, dict):
-        logger.error("Ungültiges Format in Translation-Datei %s – erwartet JSON-Objekt.", trans_path)
+        logger.error("Ungültiges Format in Translation-Datei %s", trans_path)
         sys.exit(1)
 
     existing_map = {str(k).strip(): v for k, v in existing_raw.items() if isinstance(v, str) and str(k).strip()}
-    active_keys = set(seen.keys())
+    kept = [(gk, val) for gk, val in existing_map.items() if gk in seen]
+    added = [(gk, name) for gk, name in sorted_items if gk not in existing_map]
+    removed = len(existing_map) - len(kept)
 
-    kept_items = [(gk, val) for gk, val in existing_map.items() if gk in active_keys]
-    added_items = [(gk, name) for gk, name in sorted_items if gk not in existing_map]
-    removed_count = len(existing_map) - len(kept_items)
+    if added or removed:
+        _write_translation_file(trans_path, kept + added)
+        logger.info("Translation synchronisiert (%s): +%d neu, -%d entfernt (gesamt %d).", os.path.basename(trans_path), len(added), removed, len(kept) + len(added))
 
-    if not added_items and removed_count == 0:
-        return False
-
-    merged_items = kept_items + added_items
-    _write_translation_file(trans_path, merged_items, profile_name=profile_name)
-    logger.info(
-        "[%s] Translation-Datei synchronisiert (%s): +%d neu, -%d entfernt (gesamt %d).",
-        profile_name, os.path.basename(trans_path), len(added_items), removed_count, len(merged_items),
-    )
-    return True
-
-def load_translation_map(filepath: str | None) -> dict[str, str]:
-    if not filepath or not os.path.exists(filepath):
+def load_translation_map(filepath: str) -> dict[str, str]:
+    if not os.path.exists(filepath):
         return {}
     try:
         with open(filepath, encoding="utf-8") as fh:
@@ -346,26 +267,16 @@ def load_translation_map(filepath: str | None) -> dict[str, str]:
     except Exception as exc:
         logger.error("Fehler in Translation-Datei %s: %s", filepath, exc)
         sys.exit(1)
-
     if not isinstance(data, dict):
-        logger.error("Ungültiges Format in Translation-Datei %s – erwartet JSON-Objekt.", filepath)
+        logger.error("Ungültiges Format in Translation-Datei %s", filepath)
         sys.exit(1)
-
-    trans_map = {
-        str(k).strip(): v.strip()
-        for k, v in data.items()
-        if isinstance(v, str) and str(k).strip() and v.strip()
-    }
+    trans_map = {str(k).strip(): v.strip() for k, v in data.items() if isinstance(v, str) and str(k).strip() and v.strip()}
     logger.info("Translation %s: %d Zuordnungen aktiv.", os.path.basename(filepath), len(trans_map))
     return trans_map
 
-def _resolve_translated_id(ch: dict, trans_map: dict[str, str]) -> str:
+def _resolve_id(ch: dict, trans_map: dict[str, str]) -> str:
     orig_id = str(ch.get("gridKey") or ch.get("id")).strip()
     return trans_map.get(orig_id, orig_id)
-
-# ---------------------------------------------------------------------------
-# Cache & Senderlisten
-# ---------------------------------------------------------------------------
 
 def _cache_is_fresh() -> bool:
     return os.path.exists(CHANNELS_CACHE_FILE) and (time.time() - os.path.getmtime(CHANNELS_CACHE_FILE)) < CACHE_MAX_AGE_HOURS * 3600
@@ -384,10 +295,7 @@ def load_channels_cache() -> dict | None:
         return None
 
 def save_channels_cache(channels_by_region: dict):
-    minimal = {
-        reg: {gk: {k: ch.get(k, "") for k in ("id", "gridKey", "name", "logo")} for gk, ch in chs.items()}
-        for reg, chs in channels_by_region.items()
-    }
+    minimal = {reg: {gk: {k: ch.get(k, "") for k in ("id", "gridKey", "name", "logo")} for gk, ch in chs.items()} for reg, chs in channels_by_region.items()}
     os.makedirs(os.path.dirname(os.path.abspath(CHANNELS_CACHE_FILE)), exist_ok=True)
     with open(CHANNELS_CACHE_FILE, "w", encoding="utf-8") as fh:
         json.dump({"generated": datetime.now(LOCAL_TZ).isoformat(), "genre": TARGET_GENRE, "channels": minimal}, fh, indent=2, ensure_ascii=False)
@@ -436,13 +344,7 @@ def write_senderliste(old_channels: dict, new_channels: dict):
     blocks.sort(key=lambda b: b[0], reverse=True)
 
     counts = " ".join(f"({len(new_channels.get(r, {}))} {r.upper()})" for r in region_order)
-    lines = [
-        "=" * 68,
-        f"PLEX LIVE TV SENDERLISTE (GENRE: {TARGET_GENRE.upper()}) – Aktualisiert: {now_str}",
-        f"Gesamt: {len(new_agg)} Sender {counts}",
-        "=" * 68,
-        "",
-    ]
+    lines = ["=" * 68, f"PLEX LIVE TV SENDERLISTE (GENRE: {TARGET_GENRE.upper()}) – Aktualisiert: {now_str}", f"Gesamt: {len(new_agg)} Sender {counts}", "=" * 68, ""]
     if not old_channels and not blocks:
         lines.extend(["(Erster Abruf – noch keine Vergleichsdaten vorhanden)", ""])
     elif not blocks:
@@ -450,44 +352,30 @@ def write_senderliste(old_channels: dict, new_channels: dict):
     else:
         for _, hdr, items in blocks:
             lines.extend([hdr, *items, ""])
+    lines.extend(["=== Gesamtliste ===", *sorted((f"{v['name']} ({', '.join(v['regions'])})" for v in new_agg.values()), key=str.lower)])
+    _write_lines(SENDERLISTE_FILE, lines)
 
-    lines.append("=== Gesamtliste ===")
-    lines.extend(sorted((f"{v['name']} ({', '.join(v['regions'])})" for v in new_agg.values()), key=str.lower))
-
-    os.makedirs(os.path.dirname(os.path.abspath(SENDERLISTE_FILE)), exist_ok=True)
-    with open(SENDERLISTE_FILE, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines) + "\n")
-
-def write_profile_senderliste(profile: dict, entries: list[tuple[dict, str, str, str]], channels_by_region: dict, wl_enabled: bool, trans_map: dict[str, str]):
-    path = profile.get("senderlist")
-    if not path:
-        return
+def write_profile_senderliste(entries: list[tuple[dict, str, str, str]], channels_by_region: dict, wl_enabled: bool, trans_map: dict[str, str]):
     agg = _aggregate_channels(channels_by_region)
     rows = []
     for ch, _, _, _ in entries:
         orig_id = str(ch.get("gridKey") or ch.get("id"))
-        final_id = _resolve_translated_id(ch, trans_map)
+        final_id = _resolve_id(ch, trans_map)
         name = str(ch.get("name") or orig_id).strip()
         regs = ", ".join(agg[orig_id]["regions"]) if orig_id in agg else ""
         rows.append((name, f"{orig_id} -> {final_id}" if final_id != orig_id else orig_id, f" [{regs}]" if regs else ""))
     rows.sort(key=lambda r: r[0].casefold())
 
-    wl_label = os.path.basename(profile["whitelist"]) + ("" if wl_enabled else " (deaktiviert)")
+    wl_label = os.path.basename(PROFILE["whitelist"]) + ("" if wl_enabled else " (deaktiviert)")
     lines = [
         "=" * 68,
-        f"PLEX SENDERLISTE [{profile['name'].upper()}] (Whitelist: {wl_label})",
+        f"PLEX SENDERLISTE [{PROFILE['name'].upper()}] (Whitelist: {wl_label})",
         f"Gesamt: {len(rows)} Sender | Erstellt am: {datetime.now(LOCAL_TZ).strftime('%d.%m.%Y %H:%M:%S %Z')}",
         "=" * 68,
         "",
         *(f"{n} ({ids}){reg}" for n, ids, reg in rows),
     ]
-    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines) + "\n")
-
-# ---------------------------------------------------------------------------
-# Plex API (Token, Kanäle, EPG)
-# ---------------------------------------------------------------------------
+    _write_lines(PROFILE["senderlist"], lines)
 
 def get_anonymous_token(region: str = "us") -> tuple[str | None, str | None]:
     client_id = uuid.uuid4().hex
@@ -504,14 +392,10 @@ def get_anonymous_token(region: str = "us") -> tuple[str | None, str | None]:
                 if resp.status_code not in (200, 201):
                     time.sleep(2)
                     continue
-                token = None
                 try:
                     token = resp.json().get("authToken")
                 except ValueError:
-                    try:
-                        token = ET.fromstring(resp.text).attrib.get("authToken")
-                    except ET.ParseError:
-                        pass
+                    token = ET.fromstring(resp.text).attrib.get("authToken")
                 if token:
                     logger.info("Token erfolgreich für Region=%s", region)
                     return token, client_id
@@ -524,12 +408,10 @@ def get_anonymous_token(region: str = "us") -> tuple[str | None, str | None]:
     return None, None
 
 def fetch_channels_from_api(token: str, client_id: str, region: str) -> dict[str, dict]:
-    ip = GEO_IPS.get(region, GEO_IPS["ca"])
-    session = _get_thread_session()
     try:
-        resp = session.get(
+        resp = _get_thread_session().get(
             f"https://epg.provider.plex.tv/lineups/plex/channels?genre={TARGET_GENRE}",
-            headers={**BASE_HEADERS, "X-Forwarded-For": ip},
+            headers={**BASE_HEADERS, "X-Forwarded-For": GEO_IPS.get(region, GEO_IPS["ca"])},
             params={**BASE_PARAMS, "X-Plex-Token": token, "X-Plex-Client-Identifier": client_id},
             timeout=REQUEST_TIMEOUT,
         )
@@ -556,8 +438,7 @@ def get_channels_for_regions(regions: list[str], tokens: dict[str, tuple[str, st
         if not missing:
             write_senderliste(cache, cache)
             return {r: cache[r] for r in regions}
-        result = {r: cache[r] for r in regions if r in cache}
-        to_fetch = missing
+        result, to_fetch = {r: cache[r] for r in regions if r in cache}, missing
     else:
         result, to_fetch = {}, regions
 
@@ -625,12 +506,12 @@ def _build_programmes(
     return progs
 
 def _parse_json_video(v: dict, cid: str) -> list[ET.Element]:
-    times = []
-    for m in v.get("Media", []):
-        if m.get("beginsAt") and m.get("endsAt"):
-            times.append((m["beginsAt"], m["endsAt"]))
-        else:
-            times.extend((p["beginsAt"], p["endsAt"]) for p in m.get("Part", []) if p.get("beginsAt") and p.get("endsAt"))
+    times = [
+        (t["beginsAt"], t["endsAt"])
+        for m in v.get("Media", [])
+        for t in ([m] if m.get("beginsAt") and m.get("endsAt") else m.get("Part", []))
+        if t.get("beginsAt") and t.get("endsAt")
+    ]
     return _build_programmes(
         cid, v.get("type", ""), v.get("title", ""), v.get("grandparentTitle", ""),
         v.get("parentIndex"), v.get("index"), v.get("grandparentArt") or v.get("art") or "",
@@ -643,12 +524,12 @@ def _parse_json_video(v: dict, cid: str) -> list[ET.Element]:
 
 def _parse_xml_video(v: ET.Element, cid: str) -> list[ET.Element]:
     a = v.attrib
-    times = []
-    for m in v.findall("Media"):
-        if m.attrib.get("beginsAt") and m.attrib.get("endsAt"):
-            times.append((m.attrib["beginsAt"], m.attrib["endsAt"]))
-        else:
-            times.extend((p.attrib["beginsAt"], p.attrib["endsAt"]) for p in m.findall("Part") if p.attrib.get("beginsAt") and p.attrib.get("endsAt"))
+    times = [
+        (t.attrib["beginsAt"], t.attrib["endsAt"])
+        for m in v.findall("Media")
+        for t in ([m] if m.attrib.get("beginsAt") and m.attrib.get("endsAt") else m.findall("Part"))
+        if t.attrib.get("beginsAt") and t.attrib.get("endsAt")
+    ]
     return _build_programmes(
         cid, a.get("type", ""), a.get("title", ""), a.get("grandparentTitle", ""),
         a.get("parentIndex"), a.get("index"), a.get("grandparentArt") or a.get("art") or "",
@@ -662,16 +543,7 @@ def _parse_xml_video(v: ET.Element, cid: str) -> list[ET.Element]:
 def _fetch_epg_for_channel(channel: dict, date_str: str, token: str, client_id: str, ip: str) -> list[ET.Element]:
     gk = channel["gridKey"]
     cid = str(gk or channel.get("id"))
-    headers = {
-        **BASE_HEADERS,
-        "Accept":                   "application/json",
-        "X-Forwarded-For":          ip,
-        "x-plex-client-identifier": client_id,
-        "x-plex-platform-version":  "132.0",
-        "x-plex-provider-version":  "7.2",
-        "x-plex-token":             token,
-        "x-plex-version":           "4.145.1",
-    }
+    headers = {**BASE_HEADERS, "Accept": "application/json", "X-Forwarded-For": ip, "x-plex-client-identifier": client_id, "x-plex-token": token}
     try:
         time.sleep(random.uniform(0.01, 0.03))
         resp = _get_thread_session().get("https://epg.provider.plex.tv/grid", headers=headers, params={"channelGridKey": gk, "date": date_str}, timeout=REQUEST_TIMEOUT)
@@ -685,9 +557,9 @@ def _fetch_epg_for_channel(channel: dict, date_str: str, token: str, client_id: 
     except Exception:
         return []
 
-def fetch_programmes_for_channels(entries: list[tuple[dict, str, str, str]], days: int = EPG_DAYS) -> dict[str, list[ET.Element]]:
+def fetch_programmes_for_channels(entries: list[tuple[dict, str, str, str]], days: int = EPG_DAYS) -> list[ET.Element]:
     if not entries:
-        return {}
+        return []
     today = datetime.now(LOCAL_TZ)
     dates = [(today + timedelta(days=d)).strftime("%Y-%m-%d") for d in range(days)]
     tasks = [(ch, d, tok, cid, ip) for ch, tok, cid, ip in entries for d in dates]
@@ -701,53 +573,42 @@ def fetch_programmes_for_channels(entries: list[tuple[dict, str, str, str]], day
             done += 1
             if done % step == 0 or done == len(tasks):
                 logger.info("[EPG-ABRUF] %d/%d (%.0f%%) – %d Sendungen (%.1fs)", done, len(tasks), done / len(tasks) * 100, len(all_progs), time.time() - start_ts)
+    return all_progs
 
-    seen, grouped = set(), {}
-    for p in all_progs:
-        key = (p.attrib["channel"], p.attrib["start"], p.attrib["stop"])
-        if key not in seen:
-            seen.add(key)
-            grouped.setdefault(key[0], []).append(p)
-    return grouped
-
-def build_epg_xml(regions: list[str], entries: list[tuple[dict, str, str, str]], progs_by_ch: dict[str, list[ET.Element]], profile_name: str, trans_map: dict[str, str]) -> str:
+def build_epg_xml(regions: list[str], entries: list[tuple[dict, str, str, str]], raw_progs: list[ET.Element], trans_map: dict[str, str]) -> str:
     tv = ET.Element("tv", {
-        "generator-info-name": f"Fellfresse Plex {'+'.join(r.upper() for r in regions)} ({TARGET_GENRE.upper()}) [{profile_name}] Kombi-EPG",
+        "generator-info-name": f"Fellfresse Plex {'+'.join(r.upper() for r in regions)} ({TARGET_GENRE.upper()}) [{PROFILE['name']}] Kombi-EPG",
         "generator-info":      datetime.now(LOCAL_TZ).strftime("%d.%m.%Y %H:%M:%S %Z"),
     })
+    id_map: dict[str, str] = {}
     seen_cids, translated = set(), 0
     for ch, _, _, _ in entries:
         orig_cid = str(ch.get("gridKey") or ch.get("id"))
-        final_cid = _resolve_translated_id(ch, trans_map)
+        final_cid = _resolve_id(ch, trans_map)
+        id_map[orig_cid] = final_cid
         translated += int(final_cid != orig_cid)
-        if final_cid in seen_cids:
-            continue
-        seen_cids.add(final_cid)
-        ch_el = ET.SubElement(tv, "channel", id=final_cid)
-        ET.SubElement(ch_el, "display-name").text = _sanitize(ch.get("name", orig_cid))
-        if ch.get("logo"):
-            ET.SubElement(ch_el, "icon", src=ch["logo"])
+        if final_cid not in seen_cids:
+            seen_cids.add(final_cid)
+            ch_el = ET.SubElement(tv, "channel", id=final_cid)
+            ET.SubElement(ch_el, "display-name").text = _sanitize(ch.get("name", orig_cid))
+            if ch.get("logo"):
+                ET.SubElement(ch_el, "icon", src=ch["logo"])
 
     seen_progs, out_progs = set(), []
-    for ch, _, _, _ in entries:
-        orig_cid = str(ch.get("gridKey") or ch.get("id"))
-        final_cid = _resolve_translated_id(ch, trans_map)
-        for p in progs_by_ch.get(orig_cid, []):
-            key = (final_cid, p.attrib["start"], p.attrib["stop"])
-            if key not in seen_progs:
-                seen_progs.add(key)
-                cp = ET.Element("programme", {**p.attrib, "channel": final_cid})
-                cp.extend(list(p))
-                out_progs.append(cp)
+    for p in raw_progs:
+        final_cid = id_map.get(p.attrib["channel"])
+        if not final_cid:
+            continue
+        key = (final_cid, p.attrib["start"], p.attrib["stop"])
+        if key not in seen_progs:
+            seen_progs.add(key)
+            p.attrib["channel"] = final_cid
+            out_progs.append(p)
 
     out_progs.sort(key=lambda p: (p.attrib["channel"], p.attrib["start"]))
     tv.extend(out_progs)
-    logger.info("[%s] XMLTV: %d Kanäle (%d übersetzt), %d Sendungen", profile_name, len(seen_cids), translated, len(out_progs))
+    logger.info("[%s] XMLTV: %d Kanäle (%d übersetzt), %d Sendungen", PROFILE["name"], len(seen_cids), translated, len(out_progs))
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE tv SYSTEM "xmltv.dtd">\n{ET.tostring(tv, encoding="unicode")}\n'
-
-# ---------------------------------------------------------------------------
-# Main
-# ---------------------------------------------------------------------------
 
 def _collect_unique(regions: list[str], ch_by_reg: dict, tok_by_reg: dict) -> list[tuple[dict, str, str, str]]:
     seen, out = set(), []
@@ -778,20 +639,17 @@ def main():
             logger.error("Cache %s fehlt oder ist leer.", CHANNELS_CACHE_FILE)
             sys.exit(1)
         all_entries = _collect_unique(list(cached.keys()), cached, {r: ("", "") for r in cached})
-        for prof in EPG_PROFILES:
-            if args.init_whitelist:
-                create_whitelist_from_cache(prof["whitelist"], cached, overwrite=True, profile_name=prof["name"])
-            if args.init_translation:
-                wl_en, keys, names, exact = load_whitelist(prof["whitelist"])
-                filt = [e for e in all_entries if _is_channel_whitelisted(e[0], str(e[0].get("gridKey") or e[0].get("id")), keys, names, exact)] if wl_en else all_entries
-                tpath = _translation_path_for_whitelist(prof["whitelist"], prof.get("translation"))
-                sync_translation_file(tpath, filt, overwrite=True, profile_name=prof["name"])
+        if args.init_whitelist:
+            create_whitelist_from_cache(PROFILE["whitelist"], cached, overwrite=True)
+        if args.init_translation:
+            wl_en, keys, names, exact = load_whitelist(PROFILE["whitelist"])
+            filt = [e for e in all_entries if _is_channel_whitelisted(e[0], str(e[0].get("gridKey") or e[0].get("id")), keys, names, exact)] if wl_en else all_entries
+            sync_translation_file(PROFILE["translation"], filt, overwrite=True)
         sys.exit(0)
 
     start_run = time.time()
     cleanup_output_dir()
-    for prof in EPG_PROFILES:
-        create_whitelist_from_cache(prof["whitelist"], overwrite=False, profile_name=prof["name"])
+    create_whitelist_from_cache(PROFILE["whitelist"], overwrite=False)
 
     tokens = {}
     with ThreadPoolExecutor(max_workers=len(args.regions)) as pool:
@@ -807,34 +665,20 @@ def main():
         logger.error("Keine gültigen Regionen verfügbar – Abbruch.")
         sys.exit(1)
 
-    for prof in EPG_PROFILES:
-        create_whitelist_from_cache(prof["whitelist"], ch_by_reg, overwrite=False, profile_name=prof["name"])
-
+    create_whitelist_from_cache(PROFILE["whitelist"], ch_by_reg, overwrite=False)
     all_entries = _collect_unique(valid_regions, ch_by_reg, tokens)
-    by_prof, trans_by_prof, union_map = {}, {}, {}
 
-    for prof in EPG_PROFILES:
-        pname = prof["name"]
-        wl_en, keys, names, exact = load_whitelist(prof["whitelist"])
-        filt = [e for e in all_entries if _is_channel_whitelisted(e[0], str(e[0].get("gridKey") or e[0].get("id")), keys, names, exact)] if wl_en else list(all_entries)
-        logger.info("[%s] Whitelist: %d/%d Sender aktiv.", pname, len(filt), len(all_entries))
+    wl_en, keys, names, exact = load_whitelist(PROFILE["whitelist"])
+    filt = [e for e in all_entries if _is_channel_whitelisted(e[0], str(e[0].get("gridKey") or e[0].get("id")), keys, names, exact)] if wl_en else list(all_entries)
+    logger.info("[%s] Whitelist: %d/%d Sender aktiv.", PROFILE["name"], len(filt), len(all_entries))
 
-        tpath = _translation_path_for_whitelist(prof["whitelist"], prof.get("translation"))
-        sync_translation_file(tpath, filt, overwrite=False, profile_name=pname)
-        trans_map = load_translation_map(tpath)
+    sync_translation_file(PROFILE["translation"], filt, overwrite=False)
+    trans_map = load_translation_map(PROFILE["translation"])
+    write_profile_senderliste(filt, ch_by_reg, wl_en, trans_map)
 
-        by_prof[pname] = filt
-        trans_by_prof[pname] = trans_map
-        write_profile_senderliste(prof, filt, ch_by_reg, wl_en, trans_map)
-        for e in filt:
-            union_map.setdefault(str(e[0].get("gridKey") or e[0].get("id")), e)
-
-    progs_by_ch = fetch_programmes_for_channels(list(union_map.values()), days=args.days)
-
-    for prof in EPG_PROFILES:
-        pname = prof["name"]
-        xml_str = build_epg_xml(valid_regions, by_prof[pname], progs_by_ch, pname, trans_by_prof[pname])
-        write_epg_file(prof["output"], xml_str)
+    raw_progs = fetch_programmes_for_channels(filt, days=args.days)
+    xml_str = build_epg_xml(valid_regions, filt, raw_progs, trans_map)
+    write_epg_file(PROFILE["output"], xml_str)
 
     mins, secs = divmod(int(time.time() - start_run), 60)
     logger.info("Fertig in %02d:%02d Min. – EPGs unter %s", mins, secs, os.path.abspath(EPG_OUTPUT_DIR))
