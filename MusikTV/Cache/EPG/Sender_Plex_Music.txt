@@ -1,6 +1,6 @@
 ====================================================================
 PLEX SENDERLISTE [MUSIC] (Whitelist: whitelist_musik.json)
-Gesamt: 22 Sender | Erstellt am: 27.12.2026 04:04:29 CET
+Gesamt: 22 Sender | Erstellt am: 27.12.2026 04:07:09 CET
 ====================================================================
 
 Metal.Rocks (68e9436dda6bb987138625c7 -> Metal.Rocks) [DE, UK, CA, US]
