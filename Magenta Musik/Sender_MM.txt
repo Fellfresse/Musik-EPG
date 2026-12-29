@@ -1,6 +1,11 @@
-Anbieter: 1 | Gesamt: 6 Sender
-Erstellt am: 28.12.2026 um 16:02:17 CET
+Anbieter: 2 | Gesamt: 8 Sender
+Erstellt am: 29.12.2026 um 04:02:19 CET
 =======================================================
+
+[Free DE EPG] (2 Sender)
+----------------------------------------
+  Magenta Musik 1 (Magenta Musik 1)
+  Magenta Musik 2 (Magenta Musik 2)
 
 [Dummy] (6 Sender)
 ----------------------------------------
