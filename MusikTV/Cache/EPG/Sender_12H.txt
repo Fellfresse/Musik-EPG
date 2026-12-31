@@ -1,5 +1,5 @@
 Anbieter: 9 | Gesamt: 43
-Erstellt am: 27.12.2026 um 04:14:37 CET
+Erstellt am: 31.12.2026 um 22:03:28 CET
 =======================================================
 
 [Music Box] (4 Sender)
@@ -12,18 +12,18 @@ Erstellt am: 27.12.2026 um 04:14:37 CET
 [Vantage TV] (6 Sender)
 ----------------------------------------
   Vantage Base (vbase)
-  Vantage Christmas (vxmas)
   Vantage Classic (vclassic)
   Vantage Dance (vdance)
+  Vantage Hits (vhits)
   Vantage Music (vmusic)
   Vantage Rock (vrock)
 
 [Rakuten TV DE] (7 Sender)
 ----------------------------------------
   Deluxe Deutschpop (deluxe-deutschpop)
+  That's 70s (that-s-70s)
   That's 80s (that-s-80s)
   That's 90s00s (that-s-90s00s)
-  that's Christmas (that-s-70s)
   That's ROCK (that-s-rock)
   Vevo Pop (vevo-pop-de)
   Vevo Schlager Pop (vevo-schlager-pop-de)
