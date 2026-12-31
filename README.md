@@ -12,9 +12,9 @@ https://github.com/Fellfresse/Musik-EPG/raw/refs/heads/main/MusikTV/epg-musiktv.
 ```
 Visual Radio
 ```
-https://github.com/Fellfresse/Musik-EPG/raw/refs/heads/main/Visual Radio/epg-visual_radio.xml.gz
+https://github.com/Fellfresse/Musik-EPG/raw/refs/heads/main/Visual%20Radio/epg-visual_radio.xml.gz
 ```
 Magenta Musik
 ```
-https://github.com/Fellfresse/Musik-EPG/raw/refs/heads/main/Magenta Musik/epg-magenta_musik.xml.gz
+https://github.com/Fellfresse/Musik-EPG/raw/refs/heads/main/Magenta%20Musik/epg-magenta_musik.xml.gz
 ```
