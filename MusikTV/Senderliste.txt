@@ -1,5 +1,5 @@
 Anbieter: 4 | Gesamt: 90 Sender
-Erstellt am: 31.12.2026 um 21:10:12 CET
+Erstellt am: 31.12.2026 um 22:10:14 CET
 =======================================================
 
 [Samsung TV Plus] (17 Sender)
@@ -44,8 +44,8 @@ Erstellt am: 31.12.2026 um 21:10:12 CET
   Vantage Rock (vrock)
   Vantage Classic (vclassic)
   Vantage Base (vbase)
-  Vantage Christmas (vxmas)
-  that's Christmas (that-s-70s)
+  Vantage Hits (vhits)
+  That's 70s (that-s-70s)
   That's 80s (that-s-80s)
   That's ROCK (that-s-rock)
   That's 90s00s (that-s-90s00s)
