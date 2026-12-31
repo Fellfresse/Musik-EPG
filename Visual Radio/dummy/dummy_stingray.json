@@ -1,0 +1,145 @@
+################################################################################
+# Stingray - Dummy von Fellfresse
+################################################################################
+[
+  {
+    "id": "Stingray Movie Music", "name": "Movie Music by Stingray", "title": "Movie Music",
+    "desc": "Rund um die Uhr die größten Soundtracks und berühmtesten Filmmelodien."
+  },
+  {
+    "id": "Stingray Hit List", "name": "Stingray Hit List", "title": "Hit List",
+    "desc": "Schalte ein für die Hits von heute. So kennst du die nächsten Chartstürmer schon vor allen anderen!"
+  },
+  {
+    "id": "Stingray Euro Hits", "name": "Stingray Euro Hits", "title": "Euro Hits",
+    "desc": "Genieße Europas beliebteste und aktuellste Musik, inklusive Hits von lokalen und internationalen Künstlern."
+  },
+  {
+    "id": "Stingray Greatest Hits", "name": "Stingray Greatest Hits", "title": "Greatest Hits",
+    "desc": "Tauche ein in einen vielseitigen Mix der ikonischsten Tracks von den 70ern bis heute und entdecke die Hits, die Generationen geprägt haben."
+  },
+  {
+    "id": "Stingray 80s-90s-pop", "name": "Stingray 80s & 90s Pop DE", "title": "80s & 90s Pop",
+    "desc": "Die größten Pop-Hits und Kultklassiker aus den 80er- und 90er-Jahren nonstop."
+  },
+  {
+    "id": "Stingray Schlager", "name": "Stingray Schlager DE", "title": "Schlager",
+    "desc": "Die besten deutschen Schlager-Hits, Kultklassiker und aktuellen Ohrwürmer zum Mitsingen und Feiern."
+  },
+  {
+    "id": "Stingray Soft Hits", "name": "Stingray Soft Hits", "title": "Soft Hits",
+    "desc": "Rund um die Uhr die besten Soft-Pop-Hits und Balladen."
+  },
+  {
+    "id": "Stingray Pop Adult", "name": "Stingray Pop Adult", "title": "Pop Adult",
+    "desc": "Dieser Mix aus zeitgenössischem Pop und Rock der angesagtesten Künstler von heute bietet auch Klassiker, die immer wieder Freude machen."
+  },
+  {
+    "id": "Stingray Flashback '70s", "name": "Stingray Flashback '70s", "title": "Flashback '70s",
+    "desc": "Zeitreise in eines der explosivsten Jahrzehnte der Musikgeschichte, als Woodstock und die letzten Tage der Disco regierten."
+  },
+  {
+    "id": "Stingray Remember the '80s", "name": "Stingray Remember the '80s", "title": "Remember the '80s",
+    "desc": "Erlebe das Jahrzehnt der Dauerwellen und Schulterpolster neu! Der Synth-Pop-Sound weckt garantiert deine schönsten 80er-Erinnerungen."
+  },
+  {
+    "id": "Stingray Nothin' But '90s", "name": "Stingray Nothin' But '90s", "title": "Nothin' But '90s",
+    "desc": "Entdecke 90er-Grunge, Pop, Hip-Hop und Country aus einer unvergesslichen Ära voller Hits neu."
+  },
+  {
+    "id": "Stingray Y2K", "name": "Stingray Y2K", "title": "Y2K",
+    "desc": "Reise zurück zu den schönsten Erinnerungen der Millennial-Generation mit ikonischen Künstlern aus den 2000ern."
+  },
+  {
+    "id": "Stingray Classic Rock", "name": "Stingray Classic Rock", "title": "Classic Rock",
+    "desc": "Dieser Kanal bietet alle zeitlosen Rock-Klassiker, die du kennst und liebst."
+  },
+  {
+    "id": "Stingray Alternative", "name": "Stingray Alternative", "title": "Alternative",
+    "desc": "Genieße alle Alternative-Hits, die du kennst und liebst, sowie einige versteckte Perlen von den 80ern bis heute."
+  },
+  {
+    "id": "Stingray Hot Country", "name": "Stingray Hot Country", "title": "Hot Country",
+    "desc": "Die Country-Musik von heute ist angesagt wie nie und wird immer heißer. Dieser Mix vereint brandneue Hits und Favoriten des letzten Jahrzehnts."
+  },
+  {
+    "id": "Stingray Country Greats", "name": "Stingray Country Greats", "title": "Country Greats",
+    "desc": "Die goldenen Jahrzehnte der Country-Musik von den 50ern bis in die 80er – 24 Stunden nonstop."
+  },
+  {
+    "id": "Stingray Soul Storm", "name": "Stingray Soul Storm", "title": "Soul Storm",
+    "desc": "Verliere dich in den sanften und sinnlichen Rhythmen von zeitgenössischem Soul und R&B. Dieser Mix vereint Songs von Legenden und neuen Stars."
+  },
+  {
+    "id": "Stingray Easy Listening", "name": "Stingray Easy Listening", "title": "Easy Listening",
+    "desc": "Mach es dir bequem für pure Entspannung mit Easy-Listening-Hits der Chartstürmer, die du liebst."
+  },
+  {
+    "id": "Stingray Hip-Hop'RnB", "name": "Stingray Hip-Hop/R&B", "title": "Hip-Hop/R&B",
+    "desc": "Erlebe die frischesten Beats der angesagtesten Künstler der heutigen Szene. Sie haben Biss, bleiben aber eingängig!"
+  },
+  {
+    "id": "Stingray Éxitos del Momento", "name": "Stingray Éxitos del Momento", "title": "Éxitos del Momento",
+    "desc": "Heize dir ein mit den besten Rhythmen und Beats von heute, die garantiert bei jedem das Latin-Fieber wecken."
+  },
+  {
+    "id": "Stingray Romance Latino", "name": "Stingray Romance Latino", "title": "Romance Latino",
+    "desc": "Perfekt für entspannte Abende: Zeitlose Latin-Romantik und leidenschaftliche Balladen nonstop."
+  },
+  {
+    "id": "Stingray Smooth Jazz", "name": "Stingray Smooth Jazz", "title": "Smooth Jazz",
+    "desc": "Entdecke die angesagtesten zeitgenössischen Jazz-Künstler in einer sanft fließenden Klanglandschaft mit Gitarren, Saxophonen, Klavieren und Trompeten."
+  },
+  {
+    "id": "Stingray Today's K-Pop", "name": "Stingray Today's K-Pop", "title": "Today's K-Pop",
+    "desc": "Schalte ein für die fesselnden Mega-Hits der heutigen K-Pop-Superstars. Fans in Korea und auf der ganzen Welt bekommen einfach nicht genug!"
+  },
+  {
+    "id": "Stingray Spa", "name": "Stingray Spa", "title": "Spa",
+    "desc": "Beruhige deine Seele, entspanne deinen Körper und inspiriere deinen Geist mit rein instrumentaler elektroakustischer Musik."
+  },
+  {
+    "id": "Stingray Holidayscapes", "name": "Stingray Holidayscapes", "title": "Holidayscapes",
+    "desc": "Festliche Stimmung und stimmungsvolle Feiertagsmusik für die schönste Zeit des Jahres."
+  },
+  {
+    "id": "Stingray Karaoke [EU]", "name": "Stingray Karaoke [EU]", "title": "Karaoke",
+    "desc": "Eine Auswahl an beliebten Karaoke-Hits und Partysongs zum Mitsingen."
+  },
+  {
+    "id": "Stingray Karaoke", "name": "Stingray Karaoke", "title": "Karaoke",
+    "desc": "Eine Auswahl an beliebten Karaoke-Hits und Partysongs zum Mitsingen."
+  },
+  {
+    "id": "Stingray Jukebox Oldies", "name": "Stingray Jukebox Oldies", "title": "Jukebox Oldies",
+    "desc": "Die Tage des frühen Rock 'n' Roll aus den 50er- und 60er-Jahren."
+  },
+  {
+    "id": "Stingray Souvenirs", "name": "Stingray Souvenirs", "title": "Souvenirs",
+    "desc": "Die besten Erinnerungssongs und Klassiker aus den Jahren 1975 bis 1990."
+  },
+  {
+    "id": "Stingray le Palmares", "name": "Stingray Le Palmarès", "title": "Le Palmarès",
+    "desc": "Ein zweisprachiger Mix aus der besten Musik von heute für Erwachsene und einer starken Auswahl an Favoriten von gestern, der dir ein Lächeln ins Gesicht zaubert."
+  },
+  {
+    "id": "Stingray Nostalgie", "name": "Stingray Nostalgie", "title": "Nostalgie",
+    "desc": "Französische Chansons und Klassiker aus den 50er-, 60er- und 70er-Jahren."
+  },
+  {
+    "id": "Stingray Franco Pop", "name": "Stingray Franco Pop", "title": "Franco Pop",
+    "desc": "Französischsprachige Pop-Hits aus den 90ern und darüber hinaus."
+  },
+  {
+    "id": "Stingray Franco Retro", "name": "Stingray franco rétro", "title": "Franco Rétro",
+    "desc": "Finde sofort wieder zu guter Laune dank dieser fröhlichen und unbeschwerten französischsprachigen Songs aus der Yéyé-Ära der 60er-Jahre."
+  },
+  {
+    "id": "Stingray Franco Country", "name": "Stingray Franco Country", "title": "Franco Country",
+    "desc": "Neue und traditionelle Country-Musik auf Französisch."
+  },
+  {
+    "id": "Stingray TikTok Radio", "name": "TikTok Radio on Stingray", "title": "TikTok Radio",
+    "desc": "Angesagte Trend-Songs direkt von den Trendsettern."
+  }
+]

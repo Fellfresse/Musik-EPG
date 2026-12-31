@@ -1,1 +1,484 @@
-
+################################################################################
+# Dummy von Fellfresse
+################################################################################
+{
+  "tz": "Europe/Berlin",
+  "channels": [
+    {
+      "id": "swr3.de",
+      "name": "SWR3",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-05:00 POPNACHT", "05:00-10:00 MORNINGSHOW", "10:00-13:00 NOW", "13:00-16:00 PUSH", "16:00-19:00 MOVE", "19:00-22:00 PLAY", "22:00-24:00 SOUNDS"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-05:00 POPNACHT", "05:00-10:00 MORNINGSHOW", "10:00-13:00 NOW", "13:00-16:00 PUSH", "16:00-19:00 MOVE", "19:00-24:00 POP"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-06:00 POPNACHT", "06:00-09:00 FIT", "09:00-13:00 NOW", "13:00-16:00 PUSH", "16:00-19:00 EASY", "19:00-24:00 POP"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-06:00 POPNACHT", "06:00-09:00 FIT", "09:00-19:00 EASY", "19:00-24:00 POP"]
+        }
+      ]
+    },
+    {
+      "id": "dasding.de",
+      "name": "DASDING",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-05:00 Die junge Nacht der ARD", "05:00-10:00 DASDING Good Morningshow", "10:00-14:00 DASDING am Vormittag", "14:00-18:00 DASDING am Nachmittag", "18:00-22:00 DASDING PLAY", "22:00-24:00 Talk & Musik-Specials (Blue Moon / Deutschrap ideal)"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-05:00 Die junge Nacht der ARD", "05:00-10:00 DASDING Good Morningshow", "10:00-14:00 DASDING am Vormittag", "14:00-18:00 DASDING am Nachmittag", "18:00-22:00 DASDING PLAY", "22:00-24:00 ClubDING"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-06:00 Die junge Nacht der ARD", "06:00-10:00 DASDING am Samstagmorgen", "10:00-14:00 DASDING am Samstagvormittag", "14:00-18:00 DASDING am Samstagnachmittag", "18:00-22:00 DASDING Weekend WarmUp", "22:00-24:00 ClubDING"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-01:00 DASDING Musik Nonstop", "01:00-06:00 Die junge Nacht der ARD", "06:00-10:00 DASDING am Sonntagmorgen", "10:00-14:00 DASDING am Sonntagvormittag", "14:00-18:00 DASDING am Sonntagnachmittag", "18:00-22:00 DASDING Musik Nonstop / Sprechstunde", "22:00-23:00 Die DASDING Podcasts", "23:00-24:00 DASDING Musik Nonstop"]
+        }
+      ]
+    },
+    {
+      "id": "oe3.orf.at",
+      "name": "Hitradio Ö3",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-05:00 Ö3-Hitnacht", "05:00-09:00 Ö3-Wecker", "09:00-12:00 Ö3-Vormittagsshow", "12:00-13:00 Ö3-Mittagsjournal", "13:00-16:00 Ö3-Playlist", "16:00-19:00 Ö3-Drivetime-Show", "19:00-22:00 Treffpunkt Ö3", "22:00-24:00 Ö3-Musiknacht"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-05:00 Ö3-Hitnacht", "05:00-09:00 Ö3-Wecker", "09:00-12:00 Ö3-Vormittagsshow", "12:00-13:00 Ö3-Mittagsjournal", "13:00-16:00 Ö3-Playlist", "16:00-19:00 Ö3-Austria Top 40", "19:00-22:00 Ö3-Hauptabendshow", "22:00-24:00 Ö3-Musiknacht"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-06:00 Ö3-Hitnacht", "06:00-09:00 Ö3-Wecker am Wochenende", "09:00-12:00 Treffpunkt Gästeliste / Ö3-Supersamstag", "12:00-16:00 Ö3-Supersamstag", "16:00-19:00 Ö3 am Wochenende", "19:00-24:00 Ö3-Samstagabend / Wochenend-Playlist"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-06:00 Ö3-Hitnacht", "06:00-09:00 Frühstück bei mir (Warm-up) / Ö3-Wecker am Wochenende", "09:00-11:00 Frühstück bei mir / Walek wandert", "11:00-16:00 Ö3-Playlist", "16:00-19:00 Ö3 am Wochenende", "19:00-22:00 Ö3 Solid Gold", "22:00-24:00 Treffpunkt Sternstunden"]
+        }
+      ]
+    },
+    {
+      "id": "steiermark.antenne.at",
+      "name": "Antenne Steiermark",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-05:00 Antenne @night", "05:00-09:00 Muntermacher", "09:00-13:00 Antenne bei der Arbeit", "13:00-18:00 Der Antenne Steiermark Nachmittag", "18:00-24:00 Antenne am Abend"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-05:00 Antenne @night", "05:00-09:00 Muntermacher", "09:00-13:00 Antenne bei der Arbeit", "13:00-15:00 Freitagsshow", "15:00-16:00 Verrückte Stunde", "16:00-18:00 Freitagsshow", "18:00-20:00 Antenne Steiermark Top 20", "20:00-24:00 Partyhitmix"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-06:00 Antenne @night", "06:00-12:00 Antenne Steiermark am Samstagvormittag", "12:00-14:00 Antenne Steiermark Top 20 (Wiederholung)", "14:00-20:00 Antenne Steiermark am Samstagnachmittag", "20:00-24:00 Partyhitmix"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-06:00 Antenne @night", "06:00-10:00 Antenne Steiermark am Sonntagmorgen", "10:00-15:00 Antenne Steiermark Sonntag", "15:00-18:00 Antenne Steiermark Sonntagnachmittag", "18:00-24:00 Antenne am Abend"]
+        }
+      ]
+    },
+    {
+      "id": "kaernten.antenne.at",
+      "name": "Antenne Kärnten",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-05:00 Antenne @night", "05:00-09:00 Muntermacher", "09:00-13:00 Antenne bei der Arbeit", "13:00-18:00 Der Antenne Kärnten Nachmittag", "18:00-24:00 Antenne am Abend"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-05:00 Antenne @night", "05:00-09:00 Muntermacher", "09:00-13:00 Antenne bei der Arbeit", "13:00-15:00 Freitagsshow", "15:00-16:00 Verrückte Stunde", "16:00-18:00 Freitagsshow", "18:00-20:00 Antenne Kärnten Top 20", "20:00-24:00 Partyhitmix"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-06:00 Antenne @night", "06:00-12:00 Antenne Kärnten am Samstagvormittag", "12:00-14:00 Antenne Kärnten Top 20 (Wiederholung)", "14:00-20:00 Antenne Kärnten am Samstagnachmittag", "20:00-24:00 Partyhitmix"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-06:00 Antenne @night", "06:00-10:00 Antenne Kärnten am Sonntagmorgen", "10:00-15:00 Antenne Kärnten Sonntag", "15:00-18:00 Antenne Kärnten Sonntagnachmittag", "18:00-24:00 Antenne am Abend"]
+        }
+      ]
+    },
+    {
+      "id": "qmusic.nl",
+      "name": "Qmusic",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-06:00 Qmusic Nacht", "06:00-09:00 Mattie & Marieke", "09:00-10:00 Het Foute Uur", "10:00-13:00 Qmusic Ochtend / Voormiddag", "13:00-16:00 Qmusic Middag", "16:00-19:00 Domien Verschuuren", "19:00-22:00 Qmusic Avond", "22:00-24:00 Qmusic Laat"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-06:00 Qmusic Nacht", "06:00-09:00 Mattie & Kai", "09:00-10:00 Het Foute Uur", "10:00-14:00 Qmusic Vrijdag", "14:00-18:00 Nederlandse Top 40", "18:00-21:00 Qmusic Vrijdagavond", "21:00-24:00 Qmusic Weekend Mix"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-07:00 Qmusic Nacht", "07:00-09:00 Qmusic Weekend Ochtend", "09:00-10:00 Het Foute Uur", "10:00-14:00 Qmusic Zaterdag", "14:00-18:00 Qmusic Zaterdagmiddag", "18:00-21:00 Qmusic Zaterdagavond", "21:00-24:00 Qmusic Dance / Weekend Mix"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-07:00 Qmusic Nacht", "07:00-09:00 Qmusic Weekend Ochtend", "09:00-10:00 Het Foute Uur", "10:00-14:00 Qmusic Zondag", "14:00-18:00 Top 40 (Herhaling) / Qmusic Zondagmiddag", "18:00-21:00 Qmusic Zondagavond", "21:00-24:00 Qmusic Laat"]
+        }
+      ]
+    },
+    {
+      "id": "538.nl",
+      "name": "Radio 538",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-06:00 53N8 Non-Stop", "06:00-10:00 De 538 Ochtendshow", "10:00-16:00 De 538 Werkdag", "16:00-19:00 De 538 Middagshow", "19:00-21:00 538 Avondshow", "21:00-24:00 538 Laat"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-06:00 53N8 Non-Stop", "06:00-10:00 De 538 Ochtendshow", "10:00-14:00 De 538 Werkdag", "14:00-18:00 538 Top 50", "18:00-21:00 538 Vrijdagavond", "21:00-24:00 538 Weekendmix & Dance"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-07:00 538 Dance Department & 53N8 Non-Stop", "07:00-12:00 538 Weekend Ochtend", "12:00-18:00 538 Zaterdagmiddag", "18:00-21:00 538 Hotline", "21:00-24:00 538 Dance Department"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-07:00 538 Dance Department & 53N8 Non-Stop", "07:00-12:00 538 Weekend Ochtend", "12:00-18:00 538 Top 50 (Herhaling) & Zondagmiddag", "18:00-21:00 538 Zondagavond", "21:00-24:00 538 Laat"]
+        }
+      ]
+    },
+    {
+      "id": "euer-radio.de",
+      "name": "Euer Radio",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-08:00 Euer Radio Nonstop Musik", "08:00-18:00 Euer Radio Tagesprogramm", "18:00-24:00 Euer Radio Live-Abend & Wunschbox"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-08:00 Euer Radio Nonstop Musik", "08:00-12:00 Aufstehen! Vom Brunch zum Lunch", "12:00-19:00 Euer Radio Wochenend-Mix", "19:00-24:00 Euer Radio Live-Specials & Wochenausklang"]
+        }
+      ]
+    },
+    {
+      "id": "iheart90s",
+      "name": "iHeart90s",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 iHeart90s – Best of the 90s", "06:00-12:00 iHeart90s – Best of the 90s", "12:00-18:00 iHeart90s – Best of the 90s", "18:00-24:00 iHeart90s – Best of the 90s"]
+        }
+      ]
+    },
+    {
+      "id": "hiphopbeats",
+      "name": "Hip Hop Beats",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 Hip Hop Beats – Non-Stop Hip Hop & R&B", "06:00-12:00 Hip Hop Beats – Non-Stop Hip Hop & R&B", "12:00-18:00 Hip Hop Beats – Non-Stop Hip Hop & R&B", "18:00-24:00 Hip Hop Beats – Non-Stop Hip Hop & R&B"]
+        }
+      ]
+    },
+    {
+      "id": "iheartcountry",
+      "name": "iHeartCountry",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 iHeartCountry – Non-Stop Country Hits", "06:00-12:00 iHeartCountry – Non-Stop Country Hits", "12:00-18:00 iHeartCountry – Non-Stop Country Hits", "18:00-24:00 iHeartCountry – Non-Stop Country Hits"]
+        }
+      ]
+    },
+    {
+      "id": "iheartcountryclassics",
+      "name": "iHeartCountry Classics",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 iHeartCountry Classics – Classic Country Hits", "06:00-12:00 iHeartCountry Classics – Classic Country Hits", "12:00-18:00 iHeartCountry Classics – Classic Country Hits", "18:00-24:00 iHeartCountry Classics – Classic Country Hits"]
+        }
+      ]
+    },
+    {
+      "id": "rtl1025",
+      "name": "RTL 102.5",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-03:00 I Nottambuli", "03:00-06:00 Crazy Club", "06:00-09:00 Non Stop News", "09:00-11:00 La Famiglia Giù Al Nord", "11:00-13:00 W l'Italia", "13:00-15:00 Miseria e nobiltà", "15:00-17:00 The Flight", "17:00-19:00 Password", "19:00-21:00 Protagonisti", "21:00-24:00 Suite 102.5"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-03:00 I Nottambuli", "03:00-06:00 Crazy Club", "06:00-09:00 Non Stop News", "09:00-11:00 La Famiglia Giù Al Nord", "11:00-13:00 No problem - W l'Italia", "13:00-15:00 Miseria e nobiltà", "15:00-17:00 The Flight", "17:00-18:00 Pop around the clock", "18:00-19:00 Password", "19:00-21:00 Protagonisti", "21:00-24:00 Suite 102.5"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-03:00 La Discoteca Nazionale", "03:00-06:00 Ma la notte no", "06:00-09:00 Non Stop News", "09:00-11:00 Chi c'è c'è, chi non c'è non parla", "11:00-13:00 No problem - W l'Italia", "13:00-15:00 Hello Weekend", "15:00-17:00 Mai visto alla radio", "17:00-19:00 Pop around the clock", "19:00-21:00 Shaker", "21:00-24:00 Suite 102.5"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-03:00 La Discoteca Nazionale", "03:00-06:00 Ma la notte no", "06:00-09:00 Non Stop News", "09:00-11:00 Chi c'è c'è, chi non c'è non parla", "11:00-13:00 No problem - W l'Italia", "13:00-15:00 Hello Weekend", "15:00-17:00 Mai visto alla radio", "17:00-19:00 Pop around the clock", "19:00-21:00 Shaker", "21:00-24:00 Suite 102.5"]
+        }
+      ]
+    },
+    {
+      "id": "rtl1025best",
+      "name": "RTL 102.5 Best",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 RTL 102.5 Best – I successi di tutti i tempi", "06:00-12:00 RTL 102.5 Best – I successi di tutti i tempi", "12:00-18:00 RTL 102.5 Best – I successi di tutti i tempi", "18:00-24:00 RTL 102.5 Best – I successi di tutti i tempi"]
+        }
+      ]
+    },
+    {
+      "id": "rtl1025disco",
+      "name": "RTL 102.5 Disco",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 RTL 102.5 Disco – Dance, House & 90s Sound", "06:00-12:00 RTL 102.5 Disco – Dance, House & 90s Sound", "12:00-18:00 RTL 102.5 Disco – Dance, House & 90s Sound", "18:00-24:00 RTL 102.5 Disco – Dance, House & 90s Sound"]
+        }
+      ]
+    },
+    {
+      "id": "rtl1025brosis",
+      "name": "RTL 102.5 Bro&Sis",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 RTL 102.5 Bro&Sis – Rap, Trap & Hip-Hop", "06:00-12:00 RTL 102.5 Bro&Sis – Rap, Trap & Hip-Hop", "12:00-18:00 RTL 102.5 Bro&Sis – Rap, Trap & Hip-Hop", "18:00-24:00 RTL 102.5 Bro&Sis – Rap, Trap & Hip-Hop"]
+        }
+      ]
+    },
+    {
+      "id": "rtl1025caliente",
+      "name": "RTL 102.5 Caliente",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 RTL 102.5 Caliente – Ritmo Latino & Reggaeton", "06:00-12:00 RTL 102.5 Caliente – Ritmo Latino & Reggaeton", "12:00-18:00 RTL 102.5 Caliente – Ritmo Latino & Reggaeton", "18:00-24:00 RTL 102.5 Caliente – Ritmo Latino & Reggaeton"]
+        }
+      ]
+    },
+    {
+      "id": "rtl1025napule",
+      "name": "RTL 102.5 Napulè",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 RTL 102.5 Napulè – La musica napoletana", "06:00-12:00 RTL 102.5 Napulè – La musica napoletana", "12:00-18:00 RTL 102.5 Napulè – La musica napoletana", "18:00-24:00 RTL 102.5 Napulè – La musica napoletana"]
+        }
+      ]
+    },
+    {
+      "id": "rtl1025traffic",
+      "name": "RTL 102.5 Traffic",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 RTL 102.5 Traffic – Musica & Info Viabilità", "06:00-12:00 RTL 102.5 Traffic – Musica & Info Viabilità", "12:00-18:00 RTL 102.5 Traffic – Musica & Info Viabilità", "18:00-24:00 RTL 102.5 Traffic – Musica & Info Viabilità"]
+        }
+      ]
+    },
+    {
+      "id": "kisskiss",
+      "name": "Radio Kiss Kiss",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu"],
+          "s": ["00:00-05:00 Kiss Kiss Play Music", "05:00-07:00 I Mattinieri", "07:00-09:00 Pippo Pelo Show", "09:00-12:00 Good Morning Kiss Kiss", "12:00-14:00 Io, tu e Kiss Kiss", "14:00-16:00 Dedikiss", "16:00-18:00 I Corrieri di Kiss Kiss", "18:00-20:00 Portami a casa Kiss Kiss", "20:00-24:00 La notte vola"]
+        },
+        {
+          "d": ["fri"],
+          "s": ["00:00-05:00 Kiss Kiss Play Music", "05:00-07:00 I Mattinieri", "07:00-09:00 Pippo Pelo Show", "09:00-12:00 Good Morning Kiss Kiss", "12:00-14:00 Io, tu e Kiss Kiss", "14:00-16:00 Dedikiss", "16:00-18:00 I Corrieri di Kiss Kiss", "18:00-20:00 Portami a casa Kiss Kiss", "20:00-22:00 Kiss Kiss Play Chart", "22:00-24:00 La notte vola"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-07:00 Kiss Kiss Play Music", "07:00-09:00 Kiss the weekend", "09:00-13:00 Kiss Kiss Play Music", "13:00-15:00 Kiss in Famiglia", "15:00-18:00 Kiss Kiss Play Music", "18:00-20:00 Kiss Kiss Play Chart", "20:00-24:00 La notte vola"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-07:00 Kiss Kiss Play Music", "07:00-09:00 Kiss the weekend", "09:00-12:00 Kiss Kiss Play Music", "12:00-15:00 Kiss in Famiglia", "15:00-18:00 Kiss Kiss Play Music", "18:00-20:00 Kiss Kiss Play Chart", "20:00-24:00 La notte vola"]
+        }
+      ]
+    },
+    {
+      "id": "radiofreccia",
+      "name": "Radiofreccia",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-06:00 Una freccia nel buio", "06:00-10:00 Rock morning", "10:00-14:00 Good vibrations", "14:00-17:00 Electric Ladyland", "17:00-18:00 Terra di nessuno", "18:00-21:00 Rebel Yell", "21:00-24:00 L'ultima luna"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-06:00 Una freccia nel buio", "06:00-10:00 Rock morning (Weekend Edition)", "10:00-14:00 Good vibrations (Weekend Edition)", "14:00-17:00 Electric Ladyland (Weekend Edition)", "17:00-18:00 Note di stile", "18:00-21:00 Rebel Yell", "21:00-24:00 L'ultima luna (Weekend Edition)"]
+        }
+      ]
+    },
+    {
+      "id": "radiozeta",
+      "name": "Radio Zeta",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-01:00 Zeta di notte", "01:00-07:00 Notturno Zeta", "07:00-09:00 Buongiorno Zeta", "09:00-11:00 Turbozeta", "11:00-13:00 Destinazione Zeta", "13:00-15:00 Zetagram", "15:00-17:00 Collettivo Zeta", "17:00-19:00 Generazione Zeta", "19:00-21:00 Aperizeta", "21:00-23:00 Fattore Zeta", "23:00-24:00 Zeta di notte"]
+        }
+      ]
+    },
+    {
+      "id": "radiobruno",
+      "name": "Radio Bruno TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-06:00 Radio Bruno Night", "06:00-10:00 La Strana Coppia", "10:00-12:00 Bruno Mattina", "12:00-13:00 Happy Hour", "13:00-15:00 Una Poltrona per 2", "15:00-17:00 Fans Club", "17:00-21:00 Drive Time", "21:00-24:00 Radio Bruno Sera"]
+        },
+        {
+          "d": ["sat"],
+          "s": ["00:00-07:00 Radio Bruno Night", "07:00-10:00 Radio Bruno Weekend", "10:00-13:00 Sabato Mattina", "13:00-16:00 Sabato Pomeriggio", "16:00-20:00 Radio Bruno Weekend", "20:00-24:00 Party Night"]
+        },
+        {
+          "d": ["sun"],
+          "s": ["00:00-07:00 Radio Bruno Night", "07:00-10:00 Radio Bruno Weekend", "10:00-13:00 Domenica Mattina", "13:00-18:00 Domenica Sport & Musica", "18:00-21:00 Radio Bruno Weekend", "21:00-24:00 Radio Bruno Sera"]
+        }
+      ]
+    },
+    {
+      "id": "radionumberone",
+      "name": "Radio Number One TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-07:00 Radio Number One Night", "07:00-10:00 La Combriccola", "10:00-13:00 Gli Spaccanotizie", "13:00-14:00 One Match", "14:00-17:00 PN1", "17:00-20:00 Donne al Volante", "20:00-24:00 Radio Number One Sera"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-08:00 Radio Number One Night", "08:00-11:00 Weekend Mattina", "11:00-14:00 Number One Weekend", "14:00-18:00 Number One Pomeriggio", "18:00-21:00 Aperitivo Number One", "21:00-24:00 Radio Number One Night"]
+        }
+      ]
+    },
+    {
+      "id": "radiocapital",
+      "name": "Radio Capital TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-06:00 Capital Night", "06:00-07:00 Capital Classic", "07:00-09:00 The Breakfast Club", "09:00-12:00 Capital Circus", "12:00-14:00 Capital Hall of Fame", "14:00-17:00 Capital Records", "17:00-19:00 Tg Zero", "19:00-21:00 Vibe", "21:00-24:00 Capital in the World"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-07:00 Capital Night", "07:00-10:00 Capital Weekend", "10:00-13:00 Capital Classic Weekend", "13:00-16:00 Capital Weekend", "16:00-19:00 Capital Charts / Special", "19:00-24:00 Capital Soft & Night"]
+        }
+      ]
+    },
+    {
+      "id": "radiopiterpan",
+      "name": "Radio Piterpan TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-07:00 Piterpan Night", "07:00-10:00 The Remix Show", "10:00-13:00 Piterpan Generation", "13:00-15:00 Piterpan a Manetta", "15:00-17:30 Moova Nella Casa", "17:30-19:30 Lo Sfogatoio", "19:30-24:00 Piterpan Party & Night"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-08:00 Piterpan Night", "08:00-12:00 Piterpan Weekend", "12:00-15:00 Piterpan Top Hits", "15:00-19:00 Piterpan Weekend Mix", "19:00-24:00 Piterpan Club & Night"]
+        }
+      ]
+    },
+    {
+      "id": "radiotivuazzurra",
+      "name": "Radio Tivu' Azzurra TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-08:00 Music & Video", "08:00-09:00 Buongiorno RTA", "09:00-11:00 A Tutta Mattina", "11:00-14:00 Mi Faccia il Piacere", "14:00-16:00 Woodstock", "16:00-19:00 Pop Corner", "19:00-22:00 Liberi Tutti", "22:00-24:00 Music & Video"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-08:00 Notturno Random", "08:00-09:00 Music & Video", "09:00-12:00 Mattina Week-End", "12:00-15:00 Music Box", "15:00-18:00 Today Sport e Stadio", "18:00-20:00 Azzurra Dance Chart", "20:00-22:00 Intratteniamoci / Ikiwa Week-End", "22:00-24:00 Music & Video"]
+        }
+      ]
+    },
+    {
+      "id": "radiotaormina",
+      "name": "Radio Taormina TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-07:00 Radio Taormina Night", "07:00-10:00 Buongiorno Taormina", "10:00-13:00 Radio Taormina Mattina", "13:00-15:00 Radio Taormina Lunch", "15:00-18:00 Radio Taormina Pomeriggio", "18:00-21:00 Radio Taormina Sera", "21:00-24:00 Radio Taormina Music"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-08:00 Radio Taormina Night", "08:00-12:00 Radio Taormina Weekend", "12:00-16:00 Radio Taormina Hits", "16:00-20:00 Radio Taormina Weekend", "20:00-24:00 Radio Taormina Party & Night"]
+        }
+      ]
+    },
+    {
+      "id": "radioitaliatv",
+      "name": "Radio Italia TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-07:00 Solo Musica Italiana (Notte)", "07:00-09:00 Buongiorno Radio Italia", "09:00-12:00 La Mattina di Radio Italia", "12:00-14:00 Radio Italia Ora", "14:00-17:00 Pomeriggio Radio Italia", "17:00-20:00 Drive Time Radio Italia", "20:00-22:00 Radio Italia Sera", "22:00-24:00 Solo Musica Italiana"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-08:00 Solo Musica Italiana (Notte)", "08:00-12:00 Weekend Radio Italia Mattina", "12:00-15:00 Radio Italia Live / Classifica", "15:00-19:00 Weekend Radio Italia Pomeriggio", "19:00-24:00 Solo Musica Italiana"]
+        }
+      ]
+    },
+    {
+      "id": "radio51tv",
+      "name": "Radio 51 TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-07:00 Radio 51 Night & Musica in RadioVisione", "07:00-10:00 Radio 51 Mattina & Flash News", "10:00-13:00 Radio 51 Giorno & Focus Territorio", "13:00-16:00 Musica in RadioVisione & Rubriche", "16:00-19:00 Radio 51 Pomeriggio & Flash News", "19:00-21:00 Speciale Arte, Cultura & Territorio", "21:00-24:00 Radio 51 Night & Musica in RadioVisione"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-08:00 Radio 51 Night & Musica in RadioVisione", "08:00-12:00 Radio 51 Weekend & Flash News", "12:00-16:00 Musica in RadioVisione & Spazio Giovani", "16:00-20:00 Radio 51 Weekend & Focus Territorio", "20:00-24:00 Radio 51 Night & Musica in RadioVisione"]
+        }
+      ]
+    },
+    {
+      "id": "virginradiotv",
+      "name": "Virgin Radio TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri"],
+          "s": ["00:00-06:30 Virgin Radio Rock Night", "06:30-10:00 Buongiorno Dr. Feelgood", "10:00-13:00 Rock & Talk", "13:00-15:00 Revolver", "15:00-18:00 Music History & Rock Afternoon", "18:00-20:00 Long Play", "20:00-22:00 Rock in Translation / Special", "22:00-24:00 Virgin Radio Rock Night"]
+        },
+        {
+          "d": ["sat", "sun"],
+          "s": ["00:00-08:00 Virgin Radio Rock Night", "08:00-12:00 Virgin Radio Weekend", "12:00-15:00 Virgin Rock 20 / Classifiche", "15:00-20:00 Virgin Radio Weekend", "20:00-24:00 Virgin Radio Rock Night"]
+        }
+      ]
+    },
+    {
+      "id": "radiodiscounttv",
+      "name": "RADIO DISCOunt TV",
+      "schedules": [
+        {
+          "d": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+          "s": ["00:00-06:00 RADIO DISCOunt TV – Non-Stop Disco, Dance & Hit", "06:00-12:00 RADIO DISCOunt TV – Non-Stop Disco, Dance & Hit", "12:00-18:00 RADIO DISCOunt TV – Non-Stop Disco, Dance & Hit", "18:00-24:00 RADIO DISCOunt TV – Non-Stop Disco, Dance & Hit"]
+        }
+      ]
+    }
+  ]
+}
